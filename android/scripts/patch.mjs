@@ -22,6 +22,43 @@ async function baseline(relative){
 }
 function exact(source,from,to){if(source.split(from).length!==2)throw Error(`Patch anchor must occur once: ${from}`);return source.replace(from,to);}
 {
+ const file='smali/vsx.smali',source=await baseline(file);
+ const anchor=source.match(/\.method public final k\(Lky6;Ln5i;Lfn7;\)Ljava\/lang\/Object;\r?\n    \.locals 10/)?.[0];
+ if(!anchor)throw Error('Native like click action changed');
+ await writeFile(path.join(decoded,file),exact(source,anchor,anchor+'\n    invoke-static {p0, p1, p2}, Lorg/pulse/fckcensor/NativeFavorites;->change(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V\n'));
+}
+// Rebuild the UI's local playlist snapshots, after database reads. Synchronizer
+// models remain untouched so native revisions and Murmur checksums stay valid.
+for(const [name,count]of [['k04',2],['kz5',1],['bl4',3],['pz4',2],['gj',2]]){
+ const file=`smali_classes4/${name}.smali`,source=await baseline(file);
+ const pattern=/    invoke-direct \{([vp]\d+), ([vp]\d+), ([vp]\d+), ([vp]\d+)\}, Lj8p;-><init>\(Lccp;Ljava\/util\/List;Ljava\/util\/List;\)V/g;
+ if([...source.matchAll(pattern)].length!==count)throw Error('Local playlist snapshot layout changed: '+name);
+ const patched=source.replace(pattern,(line,_instance,playlist,refs,models)=>`    invoke-static {${playlist}, ${refs}}, Lorg/pulse/fckcensor/NativeFavorites;->references(Ljava/lang/Object;Ljava/util/List;)Ljava/util/ArrayList;\n    move-result-object ${refs}\n    invoke-static {${playlist}, ${models}}, Lorg/pulse/fckcensor/NativeFavorites;->models(Ljava/lang/Object;Ljava/util/List;)Ljava/util/ArrayList;\n    move-result-object ${models}\n${line}`);
+ await writeFile(path.join(decoded,`smali_classes8/${name}.smali`),patched);
+ try{await unlink(path.join(decoded,file));}catch(error){if(error.code!=='ENOENT')throw error;}
+}
+{
+ const file='smali_classes4/pxn.smali',source=await baseline(file);
+ await writeFile(path.join(decoded,'smali_classes8/pxn.smali'),exact(source,'.field public q:I','.field public q:I\n\n.field public volnaUid:Ljava/lang/String;'));
+ try{await unlink(path.join(decoded,file));}catch(error){if(error.code!=='ENOENT')throw error;}
+}
+{
+ const file='smali_classes5/sjn.smali',source=await baseline(file);
+ const section=source.match(/\.method public U\(Ljava\/lang\/String;Lkv3;Lryc;Lfn7;\)Ljava\/lang\/Object;[\s\S]*?\.end method/)?.[0];
+ if(!section?.includes('.locals 18'))throw Error('Track sync action changed');
+ // Save account identity in this coroutine, rather than a global current-user variable.
+ const initial=section.match(/    :cond_3\r?\n/)?.[0];if(!initial)throw Error('Track sync initial state changed');
+ if(/\bv18\b/.test(section))throw Error('Track sync extra register is not free');
+ let patched=exact(section,'.locals 18','.locals 19');
+ const state=patched.match(/    :goto_1\r?\n/)?.[0];if(!state)throw Error('Track sync continuation anchor changed');
+ patched=exact(patched,state,state+'    move-object/from16 v18, v5\n');
+ patched=exact(patched,initial,initial+'    move-object/from16 v4, p1\n    iput-object v4, v5, Lpxn;->volnaUid:Ljava/lang/String;\n');
+ const calls=/    invoke-virtual \{v6, (v1|v3), v12\}, Lbf;->h\(Ljava\/util\/Collection;Ljava\/util\/Collection;\)V/g;
+ if([...patched.matchAll(calls)].length!==2)throw Error('Track membership applications changed');
+ patched=patched.replace(calls,(line,likes)=>`    move-object/from16 v0, v18\n    iget-object v0, v0, Lpxn;->volnaUid:Ljava/lang/String;\n    const/4 v2, 0x1\n    invoke-static {v0, ${likes}, v2}, Lorg/pulse/fckcensor/NativeFavorites;->membership(Ljava/lang/String;Ljava/util/Collection;Z)Ljava/util/Collection;\n    move-result-object ${likes}\n    const/4 v2, 0x0\n    invoke-static {v0, v12, v2}, Lorg/pulse/fckcensor/NativeFavorites;->membership(Ljava/lang/String;Ljava/util/Collection;Z)Ljava/util/Collection;\n    move-result-object v12\n${line}`);
+ await writeFile(path.join(decoded,file),exact(source,section,patched));
+}
+{
  const file='smali_classes4/jcp.smali',source=await baseline(file);
  const getter=source.match(/\.method public final e\(\)Ljava\/util\/List;[\s\S]*?\.end method/)?.[0];
  if(!getter?.includes('->A:Ljava/util/List;'))throw Error('Playlist tracks getter changed');

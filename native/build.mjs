@@ -5,8 +5,9 @@ import * as asar from'@electron/asar';
 import{build}from'esbuild';
 import{patchMain,patchRenderer}from'./patch.mjs';
 const root=path.resolve(import.meta.dirname,'..');
+const {version}=JSON.parse(await readFile(path.join(root,'package.json')));
 const source=path.resolve(process.argv[2]||path.join(root,'../../.research/volna-clean/app'));
-const destination=path.join(root,'dist/Volna-Native-0.2.0-win-x64');
+const destination=path.join(root,`dist/Volna-Native-${version}-win-x64`);
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 if(source===destination||destination.startsWith(source+path.sep))throw Error('Overlapping source and destination');
 const archive=path.join(source,'resources/app.asar'),stock=await readFile(archive),headerLength=stock.readUInt32LE(12),dataStart=8+stock.readUInt32LE(4),headerBytes=stock.subarray(16,16+headerLength),header=JSON.parse(headerBytes),names=asar.listPackage(archive);
@@ -14,11 +15,11 @@ const pkg=JSON.parse(asar.extractFile(archive,'package.json'));
 if(pkg.version!=='5.130.1'||names.some(name=>/pulsesync|wolfylibrary/i.test(name)))throw Error('A clean official Yandex Music 5.130.1 base is required');
 if(sha(stock)!=='5d8d31ef89d05be0b3c05eb48c435c867db517a47988448b1632527882e3dade')throw Error('Official base checksum mismatch');
 const replacements=new Map(),add=(name,bytes)=>replacements.set(name,Buffer.isBuffer(bytes)?bytes:Buffer.from(bytes));
-pkg.main='./volna-entry.cjs';pkg.name='VolnaUncensored';pkg.volna={version:'0.2.0',engine:'volna-native',baseVersion:pkg.version,dataRepository:'Kamilhik/Volna-Uncensored-Data',profile:'VolnaUncensored'};
+pkg.main='./volna-entry.cjs';pkg.name='VolnaUncensored';pkg.volna={version,engine:'volna-native',baseVersion:pkg.version,dataRepository:'Kamilhik/Volna-Uncensored-Data',profile:'VolnaUncensored'};
 add('volna-entry.cjs',await readFile(path.join(root,'native/entry.cjs')));
 add('volna/main.cjs',await readFile(path.join(root,'native/main.cjs')));
 for(const name of ['discord.cjs','rpc-preload.cjs','rpc-settings.html','rpc-settings.js'])add('volna/'+name,await readFile(path.join(root,'native',name)));
-add('volna/updater.cjs',(await readFile(path.join(root,'native/updater.cjs'),'utf8')).replace("VERSION='0.1.0'","VERSION='0.2.0'"));
+add('volna/updater.cjs',(await readFile(path.join(root,'native/updater.cjs'),'utf8')).replace("VERSION='0.1.0'",`VERSION='${version}'`));
 add('volna/catalogue.json',await readFile(path.join(root,'../Volna-Uncensored-Data/list_v2.json')));
 add('index.js',patchMain(asar.extractFile(archive,'index.js').toString()));
 add('preload.js',Buffer.concat([asar.extractFile(archive,'preload.js'),await readFile(path.join(root,'native/preload.cjs'))]));
@@ -33,11 +34,11 @@ for(const name of names){
  }
  if(/^app\/_next\/static\/chunks\/.*\.js$/.test(normalized)){
   const text=asar.extractFile(archive,name.slice(1)).toString();
-  if(!['getTracksMeta','getArtistTracks','getAlbumWithRichTracks','getInstantMixedSearch','getSpecialHeader','getMediaSourceBatch','getPlaylist'].some(word=>text.includes(word)))continue;
+  if(!['getTracksMeta','getArtistTracks','getAlbumWithRichTracks','getInstantMixedSearch','getSpecialHeader','getMediaSourceBatch','getPlaylist','setTracks','collection/sync'].some(word=>text.includes(word)))continue;
   const result=patchRenderer(text);if(result.hooks.length){add(normalized,result.code);hooks.push({file:normalized,methods:result.hooks});}
  }
 }
-for(const kind of ['tracks','albums','artists','search','landing','player'])if(!hooks.some(row=>row.methods.some(method=>method.kind===kind)))throw Error('Missing native integration: '+kind);
+for(const kind of ['tracks','albums','artists','search','landing','player','library','collection'])if(!hooks.some(row=>row.methods.some(method=>method.kind===kind)))throw Error('Missing native integration: '+kind);
 pkg.volna.revision=sha(Buffer.concat([...replacements.values()]));add('package.json',JSON.stringify(pkg));
 let offset=stock.length-dataStart;
 for(const[name,bytes]of replacements){let node=header;for(const part of name.split('/')){node.files??={};node.files[part]??={};node=node.files[part];}for(const key of Object.keys(node))delete node[key];const blocks=[];for(let i=0;i<bytes.length;i+=4194304)blocks.push(sha(bytes.subarray(i,i+4194304)));if(!blocks.length)blocks.push(sha(Buffer.alloc(0)));Object.assign(node,{size:bytes.length,offset:String(offset),integrity:{algorithm:'SHA256',hash:sha(bytes),blockSize:4194304,blocks}});offset+=bytes.length;}
@@ -49,5 +50,5 @@ const executable=await readFile(path.join(source,'Яндекс Музыка.exe'
 if(position<0||executable.indexOf(oldHash,position+1)>=0)throw Error('Unknown official executable integrity resource');Buffer.from(sha(json)).copy(executable,position);await writeFile(path.join(destination,'Volna Uncensored.exe'),executable);
 const built=path.join(destination,'resources/app.asar');for(const[name,bytes]of replacements)if(!asar.extractFile(built,name.replaceAll('/',path.sep)).equals(bytes))throw Error('Built asset mismatch: '+name);
 if(asar.listPackage(built).some(name=>/pulsesync|wolfylibrary/i.test(name)))throw Error('Unexpected upstream mod file');
-const report={builtAt:new Date().toISOString(),product:'Volna Uncensored',version:'0.2.0',engine:'volna-native',baseVersion:pkg.version,source:'official-yandex-installer',sourceAsarSha256:sha(stock),asarSha256:sha(next),exeSha256:sha(executable),profile:'VolnaUncensored',hooks,pulseSync:false,pulseSyncSdk:false};
+const report={builtAt:new Date().toISOString(),product:'Volna Uncensored',version,engine:'volna-native',baseVersion:pkg.version,source:'official-yandex-installer',sourceAsarSha256:sha(stock),asarSha256:sha(next),exeSha256:sha(executable),profile:'VolnaUncensored',hooks,pulseSync:false,pulseSyncSdk:false};
 await writeFile(path.join(destination,'BUILD-INFO.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({directory:destination,...report},null,2));

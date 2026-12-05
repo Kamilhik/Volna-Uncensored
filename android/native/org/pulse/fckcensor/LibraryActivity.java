@@ -164,7 +164,9 @@ public final class LibraryActivity extends Activity {
             List<String> filtered=Catalog.disclaimers("137292084",notices);
             if(filtered.size()!=2||!filtered.contains("explicit")||!filtered.contains("foreignAgent"))throw new IllegalStateException("Disclaimer filtering failed");
             if(Catalog.disclaimers("99999999999999999999",notices)!=notices)throw new IllegalStateException("Unknown ID changed");
-            android.util.Log.i(Catalog.TAG,"SELFTEST PASS: stream/cast DTOs, codecs, private Passport account, scoped track/album RKN, cached album/single models, FACE artwork and popularity");
+            for(String patched:new String[]{"sjn","pxn","vsx","gj","k04","kz5","bl4","pz4"})Class.forName(patched,true,getClassLoader());
+            NativeFavorites.selfTest();
+            android.util.Log.i(Catalog.TAG,"SELFTEST PASS: stream/cast DTOs, codecs, private Passport account, scoped track/album RKN, cached album/single models, FACE artwork, popularity and local likes sync");
         }catch(Throwable error){android.util.Log.e(Catalog.TAG,"SELFTEST FAILED",error);status.setText("Тест нативного адаптера не пройден: "+error);}
     }
 }

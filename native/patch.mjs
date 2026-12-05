@@ -1,5 +1,5 @@
 import {parse} from '@babel/parser';
-const walk=(node,visit)=>{if(!node||typeof node!=='object')return;visit(node);for(const[key,value]of Object.entries(node))if(!['loc','extra','comments'].includes(key)){if(Array.isArray(value))value.forEach(item=>walk(item,visit));else if(value&&typeof value==='object')walk(value,visit);}};
+const walk=(node,visit,parents=[])=>{if(!node||typeof node!=='object')return;visit(node,parents);for(const[key,value]of Object.entries(node))if(!['loc','extra','comments'].includes(key)){if(Array.isArray(value))value.forEach(item=>walk(item,visit,[...parents,node]));else if(value&&typeof value==='object')walk(value,visit,[...parents,node]);}};
 export function patchMain(source){
  const ast=parse(source,{sourceType:'script'}),edits=[];
  walk(ast,node=>{
@@ -15,14 +15,29 @@ const methods={
  tracks:new Set(['getTracksMeta','getTrack','getTracksBatch','getFullInfoTrack','getFullInfoTrackWithEtag']),
  albums:new Set(['getAlbums','getAlbumWithRichTracks','getAlbumWithTracksIds','getAlbumWithTracksIdsWithEtag']),
  artists:new Set(['getInfo','getBriefInfo','getArtistTracks','getArtistTrackIds','getDirectAlbums','getSafeDirectAlbums','getDiscographyAlbums','getAlsoAlbums','getSkeleton','getFamiliarYou']),
- search:new Set(['getInstantMixedSearch']),landing:new Set(['getBlock','getSkeleton']),users:new Set(['getPlaylistWithRichTracks','getPlaylistWithTracksIds','likeTrack','unlikeTrack']),playlist:new Set(['getPlaylist'])
+ search:new Set(['getInstantMixedSearch']),landing:new Set(['getBlock','getSkeleton']),users:new Set(['getPlaylistWithRichTracks','getPlaylistWithTracksIds','likeTrack','unlikeTrack']),playlist:new Set(['getPlaylist']),collection:new Set(['sync'])
 };
 export function patchRenderer(source){
- const ast=parse(source,{sourceType:'unambiguous'}),edits=[];
- walk(ast,node=>{
+ const ast=parse(source,{sourceType:'unambiguous'}),edits=[],factories=new Set();
+ walk(ast,(node,parents)=>{
+  if(node.type==='ObjectProperty'&&node.key?.name==='setTracks'&&node.value?.body?.type==='BlockStatement'){
+   const body=node.value.body,text=source.slice(body.start,body.end);
+   const map=text.match(/([A-Za-z_$][\w$]*)\.tracks\.items\.set\([^,]+,([A-Za-z_$][\w$]*\.[A-Za-z_$][\w$]*\.LIKED)\)/);
+   if(map){
+    const factory=parents.find(parent=>['FunctionExpression','ObjectMethod','ArrowFunctionExpression'].includes(parent.type)&&parent.params.length===3&&parent.params.every(p=>p.type==='Identifier'));
+    if(!factory)throw Error('Native library module factory changed');
+    const requireName=factory.params[2].name;
+    if(!factories.has(factory)){
+     factories.add(factory);
+     const position=factory.body.directives?.at(-1)?.end??factory.body.start+1;
+     edits.push({start:position,end:position,text:`;const __volnaRootStore=${requireName}(50633).M;`,internal:true});
+    }
+    edits.push({start:body.end-1,end:body.end-1,text:`;window.__VOLNA__?.syncLikesMap(${map[1]}.tracks.items,(0,__volnaRootStore)(${map[1]}).user?.account?.data?.uid,${map[2]});`,kind:'library',method:'setTracks'});
+   }
+  }
   if(node.type!=='ClassBody')return;
   const entries=node.body.filter(item=>item.type==='ClassMethod'),names=entries.map(item=>item.key.name||item.key.value);
-  const kind=names.includes('getTracksMeta')?'tracks':names.includes('getAlbumWithRichTracks')?'albums':names.includes('getArtistTracks')?'artists':names.includes('getInstantMixedSearch')?'search':names.includes('getLikedAlbums')?'users':names.includes('getPlaylist')&&names.includes('getSimilarEntities')?'playlist':names.includes('getBlock')&&(names.includes('getSpecialHeader')||names.includes('getCollectionDownloadedTracks'))?'landing':null;
+  const kind=names.includes('getTracksMeta')?'tracks':names.includes('getAlbumWithRichTracks')?'albums':names.includes('getArtistTracks')?'artists':names.includes('getInstantMixedSearch')?'search':names.includes('getLikedAlbums')?'users':names.includes('getPlaylist')&&names.includes('getSimilarEntities')?'playlist':names.includes('sync')&&names.includes('getWaves')?'collection':names.includes('getBlock')&&(names.includes('getSpecialHeader')||names.includes('getCollectionDownloadedTracks'))?'landing':null;
   const player=names.includes('createMediaSource')&&names.includes('getMediaSourceBatch')&&names.includes('getFileInfoFromResource');
   for(const entry of entries){
    const name=entry.key.name||entry.key.value;
@@ -40,5 +55,5 @@ export function patchRenderer(source){
  });
  for(const edit of edits.sort((a,b)=>b.start-a.start))source=source.slice(0,edit.start)+edit.text+source.slice(edit.end);
  if(edits.length)parse(source,{sourceType:'unambiguous'});
- return{code:source,hooks:edits.map(({kind,method})=>({kind,method}))};
+ return{code:source,hooks:edits.filter(edit=>!edit.internal).map(({kind,method})=>({kind,method}))};
 }

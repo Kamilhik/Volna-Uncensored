@@ -3,8 +3,10 @@ import vm from 'node:vm';
 import path from 'node:path';
 import {readFile} from 'node:fs/promises';
 import {createCatalogue} from './catalogue.mjs';
+import {verifyLibrary} from './verify-library.mjs';
 const root=path.resolve(import.meta.dirname,'..');
-const archive=path.join(root,'dist/Volna-Native-0.2.0-win-x64/resources/app.asar');
+const {version}=JSON.parse(await readFile(path.join(root,'package.json')));
+const archive=path.join(root,`dist/Volna-Native-${version}-win-x64/resources/app.asar`);
 const modules={},cache={};
 process.on('uncaughtException',error=>{console.error(error.name+': '+error.message);console.error(error.stack?.split('\n').slice(1,7).join('\n'));process.exit(1);});
 const context=vm.createContext({console,URL,URLSearchParams,TextEncoder,TextDecoder,setTimeout,clearTimeout,setInterval,clearInterval,queueMicrotask,performance,AbortController,structuredClone,crypto:globalThis.crypto});
@@ -37,4 +39,5 @@ console.log('Native track adapter loaded, records:',tracks.length);
 for(const track of tracks){const result=adapter(structuredClone(track));if(result.title!==track.title)throw Error('Invalid title');try{trackModel.create(result,{});}catch(error){console.error('Rejected track',track.id);console.error(String(error.message).slice(0,2500));process.exitCode=1;break;}}
 console.log('Native adapter accepted every FACE record.');
 console.log(`Embedded artist/album snapshots cover ${Object.keys(albums).length} albums and ${Object.keys(artists).length} artists.`);
+verifyLibrary({context,modules,cache,requireModule,catalogue,adapter,trackModel});
 
