@@ -38,6 +38,9 @@ public final class LibraryActivity extends Activity {
         TextView subtitle=text("Восстановленные записи · нативный порт",14,0xffc1c3ba);root.addView(subtitle);
         LinearLayout actions=new LinearLayout(this);root.addView(actions);
         Button back=button("Назад"), refresh=button("Обновить базу");actions.addView(back);actions.addView(refresh);
+        Button modUpdate = button("Обновить Volna");
+        root.addView(modUpdate);
+        modUpdate.setOnClickListener(v -> ModUpdates.check(this, true));
         back.setOnClickListener(v->finish());
         Button mode=button("Блокировки РКН: "+Catalog.blockedCount());root.addView(mode);
         mode.setOnClickListener(v->{blockedOnly=!blockedOnly;mode.setText(blockedOnly?"Показать весь каталог":"Блокировки РКН: "+Catalog.blockedCount());update();});
@@ -166,6 +169,7 @@ public final class LibraryActivity extends Activity {
             if(Catalog.disclaimers("99999999999999999999",notices)!=notices)throw new IllegalStateException("Unknown ID changed");
             for(String patched:new String[]{"sjn","pxn","vsx","gj","k04","kz5","bl4","pz4"})Class.forName(patched,true,getClassLoader());
             NativeFavorites.selfTest();
+            ModUpdates.selfTest();
             android.util.Log.i(Catalog.TAG,"SELFTEST PASS: stream/cast DTOs, codecs, private Passport account, scoped track/album RKN, cached album/single models, FACE artwork, popularity and local likes sync");
         }catch(Throwable error){android.util.Log.e(Catalog.TAG,"SELFTEST FAILED",error);status.setText("Тест нативного адаптера не пройден: "+error);}
     }

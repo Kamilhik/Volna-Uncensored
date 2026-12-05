@@ -18,7 +18,7 @@ const replacements=new Map(),add=(name,bytes)=>replacements.set(name,Buffer.isBu
 pkg.main='./volna-entry.cjs';pkg.name='VolnaUncensored';pkg.volna={version,engine:'volna-native',baseVersion:pkg.version,dataRepository:'Kamilhik/Volna-Uncensored-Data',profile:'VolnaUncensored'};
 add('volna-entry.cjs',await readFile(path.join(root,'native/entry.cjs')));
 add('volna/main.cjs',await readFile(path.join(root,'native/main.cjs')));
-for(const name of ['discord.cjs','rpc-preload.cjs','rpc-settings.html','rpc-settings.js'])add('volna/'+name,await readFile(path.join(root,'native',name)));
+for(const name of ['discord.cjs','rpc-preload.cjs','rpc-settings.html','rpc-settings.js','theme.cjs'])add('volna/'+name,await readFile(path.join(root,'native',name)));
 add('volna/updater.cjs',(await readFile(path.join(root,'native/updater.cjs'),'utf8')).replace("VERSION='0.1.0'",`VERSION='${version}'`));
 add('volna/catalogue.json',await readFile(path.join(root,'../Volna-Uncensored-Data/list_v2.json')));
 add('index.js',patchMain(asar.extractFile(archive,'index.js').toString()));

@@ -16,6 +16,7 @@ public final class InitProvider extends ContentProvider {
             ((Application)getContext().getApplicationContext()).registerActivityLifecycleCallbacks(new Application.ActivityLifecycleCallbacks() {
                 public void onActivityResumed(final Activity activity) {
                     String screen=activity.getClass().getName();
+                    if (screen.equals("ru.yandex.music.main.MainScreenActivity")) ModUpdates.check(activity, false);
                     if(!screen.equals("ru.yandex.music.settings.SettingsActivity"))return;
                     // Reserve real layout space in Settings; nothing floats over the player.
                     activity.getWindow().getDecorView().post(new Runnable(){public void run(){

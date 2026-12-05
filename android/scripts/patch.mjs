@@ -27,15 +27,51 @@ function exact(source,from,to){if(source.split(from).length!==2)throw Error(`Pat
  if(!anchor)throw Error('Native like click action changed');
  await writeFile(path.join(decoded,file),exact(source,anchor,anchor+'\n    invoke-static {p0, p1, p2}, Lorg/pulse/fckcensor/NativeFavorites;->change(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V\n'));
 }
-// Rebuild the UI's local playlist snapshots, after database reads. Synchronizer
-// models remain untouched so native revisions and Murmur checksums stay valid.
-for(const [name,count]of [['k04',2],['kz5',1],['bl4',3],['pz4',2],['gj',2]]){
- const file=`smali_classes4/${name}.smali`,source=await baseline(file);
- const pattern=/    invoke-direct \{([vp]\d+), ([vp]\d+), ([vp]\d+), ([vp]\d+)\}, Lj8p;-><init>\(Lccp;Ljava\/util\/List;Ljava\/util\/List;\)V/g;
- if([...source.matchAll(pattern)].length!==count)throw Error('Local playlist snapshot layout changed: '+name);
- const patched=source.replace(pattern,(line,_instance,playlist,refs,models)=>`    invoke-static {${playlist}, ${refs}}, Lorg/pulse/fckcensor/NativeFavorites;->references(Ljava/lang/Object;Ljava/util/List;)Ljava/util/ArrayList;\n    move-result-object ${refs}\n    invoke-static {${playlist}, ${models}}, Lorg/pulse/fckcensor/NativeFavorites;->models(Ljava/lang/Object;Ljava/util/List;)Ljava/util/ArrayList;\n    move-result-object ${models}\n${line}`);
- await writeFile(path.join(decoded,`smali_classes8/${name}.smali`),patched);
+// Reset call sites changed by older patch scripts when rebuilding an existing
+// decoded tree. The snapshot constructor now handles the merge in one place.
+for (const name of ['k04', 'kz5', 'bl4', 'pz4', 'gj']) {
+ const relative = `smali_classes4/${name}.smali`;
+ const oldLocation = path.join(decoded, `smali_classes8/${name}.smali`);
+ try { await readFile(oldLocation); } catch (error) {
+   if (error.code === 'ENOENT') continue;
+   throw error;
+ }
+ await writeFile(path.join(decoded, relative), await baseline(relative));
+ await unlink(oldLocation);
+}
+for (const relative of ['smali_classes3/d8n.smali', 'smali_classes5/vtn.smali']) {
+ const file = path.join(decoded, relative);
+ if ((await readFile(file, 'utf8')).includes('NativeFavorites;->models')) {
+   await writeFile(file, await baseline(relative));
+ }
+}
+// All playlist snapshots, including restored parcels, use this constructor.
+{
+ const file='smali_classes4/j8p.smali',source=await baseline(file);
+ const constructor=source.match(/\.method public constructor <init>\(Lccp;Ljava\/util\/List;Ljava\/util\/List;\)V[\s\S]*?\.end method/)?.[0];
+ if(!constructor?.includes('iput-object p3, p0, Lj8p;->c:Ljava/util/List;'))throw Error('Playlist snapshot constructor changed');
+ const patched=exact(constructor,'    iput-object p2, p0, Lj8p;->b:Ljava/util/List;',`    invoke-static {p1, p2}, Lorg/pulse/fckcensor/NativeFavorites;->references(Ljava/lang/Object;Ljava/util/List;)Ljava/util/List;
+    move-result-object p2
+    invoke-static {p1, p3}, Lorg/pulse/fckcensor/NativeFavorites;->models(Ljava/lang/Object;Ljava/util/List;)Ljava/util/List;
+    move-result-object p3
+    iput-object p2, p0, Lj8p;->b:Ljava/util/List;`);
+ await writeFile(path.join(decoded,'smali_classes8/j8p.smali'),exact(source,constructor,patched));
  try{await unlink(path.join(decoded,file));}catch(error){if(error.code!=='ENOENT')throw error;}
+}
+// PlaylistScreenViewModel maps both local and rich network results into the
+// visible track list here. Some flows reach this mapper without a j8p snapshot.
+{
+ const file = 'smali_classes4/nhp.smali';
+ const source = await baseline(file);
+ const call = '    invoke-static {v1, v2}, Lrq6;->x(Lccp;Ljava/util/Collection;)Lkzb;';
+ if (source.split(call).length !== 3) throw Error('Playlist screen track mapper changed');
+ const patched = source.replaceAll(call, `    invoke-static {v1, v2}, Lorg/pulse/fckcensor/NativeFavorites;->visibleTracks(Ljava/lang/Object;Ljava/util/Collection;)Ljava/util/Collection;
+    move-result-object v2
+${call}`);
+ await writeFile(path.join(decoded, 'smali_classes8/nhp.smali'), patched);
+ try { await unlink(path.join(decoded, file)); } catch (error) {
+   if (error.code !== 'ENOENT') throw error;
+ }
 }
 {
  const file='smali_classes4/pxn.smali',source=await baseline(file);
@@ -161,6 +197,9 @@ for(const directory of await readdir(decoded))if(directory.startsWith('smali')){
   }catch(error){if(error.code!=='ENOENT')throw error;}
 }
 let manifest=await baseline('AndroidManifest.xml');
+if (!manifest.includes('android.permission.REQUEST_INSTALL_PACKAGES')) {
+ manifest=exact(manifest,'</manifest>','    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>\n</manifest>');
+}
 if(profile.productName)manifest=manifest.replaceAll('android:label="@string/app_name_short"',`android:label="${profile.productName}"`);
 // Passport explicitly permits custom debug account types only in debug builds.
 // This is an app-local test flag; no device settings or other packages change.
@@ -188,12 +227,16 @@ const privateCredentialPermission='com.yandex.permission.READ_CREDENTIALS'+accou
 manifest=manifest.replaceAll('"com.yandex.permission.READ_CREDENTIALS"',`"${privateCredentialPermission}"`);
 if(!manifest.includes(`<uses-permission android:name="${privateCredentialPermission}"`))throw Error('Private credential permission request missing');
 manifest=exact(manifest,'</application>',`    <provider android:name="org.pulse.fckcensor.InitProvider" android:authorities="ru.yandex.music.pulse.fckcensor.init" android:exported="false" android:initOrder="10" />\n        <activity android:name="org.pulse.fckcensor.LibraryActivity" android:exported="true" android:label="Volna · восстановленные записи" android:theme="@android:style/Theme.Material.NoActionBar" />\n    </application>`);
+manifest = exact(manifest, '</application>', '    <receiver android:name="org.pulse.fckcensor.UpdateResult" android:exported="false" />\n    </application>');
 await writeFile(path.join(decoded,'AndroidManifest.xml'),manifest);
 await mkdir(path.join(decoded,'smali/org/pulse/fckcensor'),{recursive:true});
 await copyFile('android/native/NativeBridge.smali',path.join(decoded,'smali/org/pulse/fckcensor/NativeBridge.smali'));
 const records=JSON.parse(await readFile('android/catalog/records.json','utf8'));
 if(!records.tracks?.length)throw Error('Missing built-in catalog');
 await mkdir(path.join(decoded,'assets'),{recursive:true});
+const {version} = JSON.parse(await readFile('package.json', 'utf8'));
+if (!/^\d{1,6}(\.\d{1,6}){2}$/.test(version)) throw Error('Invalid Volna version');
+await writeFile(path.join(decoded, 'assets/volna-version.txt'), version + '\n');
 await copyFile('android/catalog/records.json',path.join(decoded,'assets/fckcensor-catalog.json'));
 await copyFile('android/catalog/rkn-index.json',path.join(decoded,'assets/fckcensor-rkn.json'));
 await copyFile('android/catalog/face-index.json',path.join(decoded,'assets/fckcensor-face.json'));

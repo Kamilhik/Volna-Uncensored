@@ -1,7 +1,8 @@
 'use strict';
-const {app,ipcMain,BrowserWindow}=require('electron');
+const {app,ipcMain,BrowserWindow,nativeTheme}=require('electron');
 const fs=require('node:fs');
 const path=require('node:path');
+const{lockDarkTheme}=require('./theme.cjs');
 let catalogue;
 let rpc,rpcSettings,rpcWindow;
 const DISCORD_APPLICATION_ID='1578668062725382175';
@@ -17,6 +18,7 @@ function audioHeaders(headers,details){
  return result;
 }
 function install(){
+ lockDarkTheme(nativeTheme);
  const root=path.join(app.getAppPath(),'volna');
  const settingsPath=path.join(app.getPath('userData'),'volna-discord.json');
  rpcSettings={enabled:true};try{const saved=JSON.parse(fs.readFileSync(settingsPath,'utf8'));if(typeof saved.enabled==='boolean')rpcSettings={enabled:saved.enabled};}catch{}

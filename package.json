@@ -1,6 +1,6 @@
 {
   "name": "volna-uncensored",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "private": true,
   "type": "module",
   "license": "MIT",
@@ -8,6 +8,7 @@
     "build:desktop": "node native/build.mjs",
     "build:installer": "node native/package-installer.mjs",
     "build:android": "node android/scripts/build.mjs",
+    "build:update-feed": "node releases/prepare-feed.mjs",
     "test": "node --test native/tests/*.test.mjs",
     "check:models": "node native/check-models.mjs",
     "check:android": "node android/scripts/check-apk.mjs"
