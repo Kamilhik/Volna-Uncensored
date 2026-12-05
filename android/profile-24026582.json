@@ -1,0 +1,25 @@
+{
+  "packageName": "ru.yandex.music",
+  "versionName": "2026.11.3 #173.1rur",
+  "versionCode": 24026582,
+  "passportAccountType": "com.yandex.passport.pulse.music",
+  "debuggable": true,
+  "apkSha256": "41db2e3b605df6edb93b3b21807b00a12380e531a0a3c4e18f6f32c3c1549ffb",
+  "source": "https://www.rustore.ru/catalog/app/ru.yandex.music",
+  "smaliSha256": {
+    "smali/o4f.smali": "ddd15f233a0e41fe8158fdc8ac6fa0db3375037b24dbef1853a285459023c638",
+    "smali/in9.smali": "0d26a2f671416b96fdfc96c612aefa60b701588252138bd4e6f0cadbb0707ae8",
+    "smali/com/yandex/music/shared/dto/track/TrackDto.smali": "80ffcfbd4f29962246731cdb49c4ada617109820533a766ba63f3965eba3f249",
+    "smali/gp2.smali": "ff1083975211c2c9a3907bb07cc967576a7085620c20f6433106585cae3383a3",
+    "smali/zlx.smali": "d73405071e008c8c6a23b013e69bd5b945d30f9cb7dfd6ceb581f5e3afcc6c1e",
+    "smali_classes4/vx.smali": "90e5321a7a278c87f721e24a65d37ecc3e5a371ed61b058d17467f60923c9c26",
+    "smali_classes3/wom.smali": "5986a68ec98d821aa1a8cd2613b03aae0bf9503d6c844887e8b8b8cf8f272c21",
+    "smali_classes5/l6t.smali": "2ecb4d10f104b9c381d53aee294534da0a515a08d2057d8f5add8ca067e7b814",
+    "smali/owx.smali": "e7c4861a565eb67f960ebdc630b655360df9294cbd2230ee80184be5d3b3c3e6",
+    "smali/aas.smali": "93b031f15c34975056a0be0a8f5844a6a87f3bde46bbc84bd4126d6a8c928c44",
+    "smali_classes4/jcp.smali": "a56e8385be8ad02dfeda66b0c7446619c30d63cce499a3957ac25ea6b73dd5b5"
+  },
+  "catalogUrl": "https://raw.githubusercontent.com/Kamilhik/Volna-Uncensored-Data/main/catalog.json",
+  "catalogManifestUrl": "https://raw.githubusercontent.com/Kamilhik/Volna-Uncensored-Data/main/manifest.json",
+  "productName": "Volna Uncensored"
+}

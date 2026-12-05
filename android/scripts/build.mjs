@@ -1,0 +1,37 @@
+import{access,mkdir,readdir,copyFile,readFile,writeFile}from'node:fs/promises';
+import{spawn}from'node:child_process';
+import{createHash}from'node:crypto';
+import path from'node:path';
+const root=path.resolve('.research/android-tools');
+const profile=JSON.parse(await readFile('android/profile-24026582.json','utf8'));
+for(const name of ['apktool.jar','apksigner.jar','pulse-test.p12','android.jar','build-tools-36/zipalign.exe'])await access(path.join(root,name));
+async function run(command,args){
+ const code=await new Promise((resolve,reject)=>{const child=spawn(command,args,{stdio:'inherit',windowsHide:true});child.on('error',reject);child.on('close',resolve);});
+ if(code!==0)throw Error(command+' exited '+code);
+}
+await run(process.execPath,['android/scripts/snapshot-catalog.mjs']);
+await run(process.execPath,['android/scripts/export-rkn-report.mjs']);
+await run(process.execPath,['android/scripts/export-face-report.mjs']);
+await run(process.execPath,['android/scripts/compile-native.mjs']);
+await run(process.execPath,['android/scripts/patch.mjs']);
+const unsigned=path.resolve('.research/Yandex-Music-FckCensor-24026582-unsigned.apk');
+await run('java',['-jar',path.join(root,'apktool.jar'),'b','.research/android-decoded','-p',path.join(root,'framework'),'-o',unsigned]);
+const aligned=path.resolve('.research/Yandex-Music-FckCensor-24026582-16k.apk');
+const zipalign=path.join(root,'build-tools-36/zipalign.exe');
+await run(zipalign,['-P','16','-f','4',unsigned,aligned]);
+const signing=path.resolve('.research/android-signing/'+Date.now());await mkdir(signing,{recursive:true});
+await run('java',['-jar',path.join(root,'apksigner.jar'),'-a',aligned,'--out',signing,'--skipZipAlign','--ks',path.join(root,'pulse-test.p12'),'--ksAlias','pulse-test','--ksPass','pulse-test-only','--ksKeyPass','pulse-test-only']);
+const generated=(await readdir(signing)).filter(n=>n.endsWith('.apk'));if(generated.length!==1)throw Error('Ambiguous signed APK output');
+const signed=path.join(signing,generated[0]);
+await run(zipalign,['-c','-P','16','4',signed]);
+await run('java',['-jar',path.join(root,'apksigner.jar'),'-a',signed,'--onlyVerify','--skipZipAlign','--verifySha256','c123fdb4ca9e6ee629205b824ae04083531fc274d7e219b7954b86cc8be0b6bf']);
+const destination='dist/android/Volna-Uncensored-24026582.apk';await mkdir(path.dirname(destination),{recursive:true});await copyFile(signed,destination);
+const bytes=await readFile(destination),sha256=createHash('sha256').update(bytes).digest('hex');
+await writeFile(destination+'.sha256',sha256+'  '+path.basename(destination)+'\n');
+const index=JSON.parse(await readFile('android/catalog/rkn-index.json','utf8'));
+const face=JSON.parse(await readFile('android/catalog/face-index.json','utf8'));
+await writeFile('dist/android/build-info.json',JSON.stringify({builtAt:new Date().toISOString(),base:profile,bytes:bytes.length,sha256,signature:'local test certificate; APK v2/v3',nativeLibraryZipAlignment:16384,rknRecords:index.count,rknAudioMappings:index.withAudio,faceRecords:face.total,faceBundled:face.bundled,faceRemote:face.remote,libraryEntry:'Settings only; no floating main-screen button'},null,2)+'\n');
+await copyFile('android/catalog/RKN-TRACKS.txt','dist/android/RKN-TRACKS.txt');
+await copyFile('android/catalog/FACE-TRACKS.txt','dist/android/FACE-TRACKS.txt');
+await copyFile('android/catalog/face-index.json','dist/android/face-index.json');
+console.log(JSON.stringify({apk:path.resolve(destination),sha256,bytes:bytes.length},null,2));

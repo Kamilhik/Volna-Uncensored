@@ -1,0 +1,4144 @@
+[
+  {
+    "id": "600002331573796",
+    "title": "БОГ РЭПА",
+    "artists": "FACE",
+    "durationMs": 136031,
+    "album": "БОГ РЭПА",
+    "releaseDate": "2024-06-07T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/bog-repa",
+      "soundcloudId": "2329573796",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJW2486919"
+    },
+    "duplicateSourceIds": [
+      "2329573796"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "ugRo5pIhPZM",
+      "title": "БОГ РЭПА (prod. by Legacy & Deevo)",
+      "start": 1429,
+      "end": 1570,
+      "duration": 141000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331573421",
+    "title": "ОСА",
+    "artists": "FACE",
+    "durationMs": 150256,
+    "album": "БОГ РЭПА",
+    "releaseDate": "2024-06-07T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/osa",
+      "soundcloudId": "2329573421",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJW2486913"
+    },
+    "duplicateSourceIds": [
+      "2329573421"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "ugRo5pIhPZM",
+      "title": "ОСА (prod. by h3llthug, feelikedyin, wickky & vvsmalibu)",
+      "start": 536,
+      "end": 686,
+      "duration": 150000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331572884",
+    "title": "ЕСЛИ МОЯ",
+    "artists": "FACE",
+    "durationMs": 164473,
+    "album": "БОГ РЭПА",
+    "releaseDate": "2024-06-07T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/esli-moya",
+      "soundcloudId": "2329572884",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJW2486914"
+    },
+    "duplicateSourceIds": [
+      "2329572884"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "ugRo5pIhPZM",
+      "title": "ЕСЛИ МОЯ (prod. by Legacy & Brookbeatz)",
+      "start": 686,
+      "end": 850,
+      "duration": 164000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331572620",
+    "title": "ПЕСНЯ ДУРАКА",
+    "artists": "FACE",
+    "durationMs": 79222,
+    "album": "БОГ РЭПА",
+    "releaseDate": "2024-06-07T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/pesnya-duraka",
+      "soundcloudId": "2329572620",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJW2486909"
+    },
+    "duplicateSourceIds": [
+      "2329572620"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "ugRo5pIhPZM",
+      "title": "ПЕСНЯ ДУРАКА (prod. by AVEPACK & kairun)",
+      "start": 0,
+      "end": 79,
+      "duration": 79000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331572371",
+    "title": "ТЯЖЁЛЫЙ МЕТАЛЛ / ТЫ НЕ ГАНГСТЕР",
+    "artists": "FACE",
+    "durationMs": 202089,
+    "album": "БОГ РЭПА",
+    "releaseDate": "2024-06-07T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/tyazhyolyj-metall-ty-ne",
+      "soundcloudId": "2329572371",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJW2486911"
+    },
+    "duplicateSourceIds": [
+      "2329572371"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "ugRo5pIhPZM",
+      "title": "ТЯЖЕЛЫЙ МЕТАЛЛ/ТЫ НЕ ГАНГСТЕР (prod. by Soulm8, Vicky Ferri, paparawone & oneclanbro / prod. by h3llthug & pinktales)",
+      "start": 239,
+      "end": 441,
+      "duration": 202000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331572197",
+    "title": "ДА, ЭТО Я",
+    "artists": "FACE",
+    "durationMs": 95246,
+    "album": "БОГ РЭПА",
+    "releaseDate": "2024-06-07T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/da-eto-ya",
+      "soundcloudId": "2329572197",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJW2486912"
+    },
+    "duplicateSourceIds": [
+      "2329572197"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "ugRo5pIhPZM",
+      "title": "ДА, ЭТО Я (prod. by h3llthug, pinktales & nema)",
+      "start": 441,
+      "end": 536,
+      "duration": 95000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331571645",
+    "title": "ПРОДОЛЖАЕМ",
+    "artists": "FACE",
+    "durationMs": 147627,
+    "album": "БОГ РЭПА",
+    "releaseDate": "2024-06-07T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/prodolzhaem",
+      "soundcloudId": "2329571645",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJW2486918"
+    },
+    "duplicateSourceIds": [
+      "2329571645"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "ugRo5pIhPZM",
+      "title": "ПРОДОЛЖАЕМ (prod. by Bogdan Dremin)",
+      "start": 1282,
+      "end": 1429,
+      "duration": 147000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331571039",
+    "title": "ЛЮБИ",
+    "artists": "FACE",
+    "durationMs": 178583,
+    "album": "БОГ РЭПА",
+    "releaseDate": "2024-06-07T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/lyubi",
+      "soundcloudId": "2329571039",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJW2486917"
+    },
+    "duplicateSourceIds": [
+      "2329571039"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "ugRo5pIhPZM",
+      "title": "ЛЮБИ (prod. by Bogdan Dremin)",
+      "start": 1104,
+      "end": 1282,
+      "duration": 178000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331570766",
+    "title": "КОНЕЦ ПЛАНЕТЫ",
+    "artists": "FACE",
+    "durationMs": 160992,
+    "album": "БОГ РЭПА",
+    "releaseDate": "2024-06-07T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/konecz-planety",
+      "soundcloudId": "2329570766",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJW2486910"
+    },
+    "duplicateSourceIds": [
+      "2329570766"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "ugRo5pIhPZM",
+      "title": "КОНЕЦ ПЛАНЕТЫ (prod. by Legacy, Brookbeatz & Aunix)",
+      "start": 79,
+      "end": 239,
+      "duration": 160000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331570691",
+    "title": "ВИКТОР БАРИНОВ",
+    "artists": "FACE",
+    "durationMs": 131528,
+    "album": "БОГ РЭПА",
+    "releaseDate": "2024-06-07T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/viktor-barinov",
+      "soundcloudId": "2329570691",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJW2486915"
+    },
+    "duplicateSourceIds": [
+      "2329570691"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "ugRo5pIhPZM",
+      "title": "ВИКТОР БАРИНОВ (prod. by FACE)",
+      "start": 850,
+      "end": 981,
+      "duration": 131000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331569413",
+    "title": "ДДТ",
+    "artists": "FACE",
+    "durationMs": 124017,
+    "album": "БОГ РЭПА",
+    "releaseDate": "2024-06-07T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/ddt",
+      "soundcloudId": "2329569413",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJW2486916"
+    },
+    "duplicateSourceIds": [
+      "2329569413"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "ugRo5pIhPZM",
+      "title": "ДДТ (prod. by LAGUNE & Gaaze)",
+      "start": 981,
+      "end": 1104,
+      "duration": 123000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001809375866",
+    "title": "От Земли",
+    "artists": "FACE",
+    "durationMs": 177836,
+    "album": "От Земли",
+    "releaseDate": "2024-04-25T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/ot-zemli",
+      "soundcloudId": "1807375866",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FRX282489720"
+    },
+    "duplicateSourceIds": [
+      "1807375866"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "RE72gWXQ7Ko",
+      "title": "FACE - От Земли",
+      "start": 0,
+      "end": 178,
+      "duration": 178000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001804496924",
+    "title": "Ненавижу",
+    "artists": "FACE",
+    "durationMs": 96794,
+    "album": "Ненавижу",
+    "releaseDate": "2024-04-18T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/nenavizhu",
+      "soundcloudId": "1802496924",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FRX282488585"
+    },
+    "duplicateSourceIds": [
+      "1802496924"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "jZ84-uFOcUE",
+      "title": "FACE - Ненавижу",
+      "start": 0,
+      "end": 97,
+      "duration": 97000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331573790",
+    "title": "Занят",
+    "artists": "FACE",
+    "durationMs": 135646,
+    "album": "Ничего хорошего",
+    "releaseDate": "2023-09-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/zanyat",
+      "soundcloudId": "2329573790",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJZ2384162"
+    },
+    "duplicateSourceIds": [
+      "2329573790"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "602PZ4LaI-s",
+      "title": "Занят",
+      "start": 889,
+      "end": 1024,
+      "duration": 135000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331573637",
+    "title": "Крест",
+    "artists": "FACE",
+    "durationMs": 156399,
+    "album": "Ничего хорошего",
+    "releaseDate": "2023-09-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/krest",
+      "soundcloudId": "2329573637",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJZ2384160"
+    },
+    "duplicateSourceIds": [
+      "2329573637"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "602PZ4LaI-s",
+      "title": "Крест",
+      "start": 545,
+      "end": 701,
+      "duration": 156000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331571708",
+    "title": "Тень",
+    "artists": "FACE",
+    "durationMs": 187752,
+    "album": "Ничего хорошего",
+    "releaseDate": "2023-09-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/ten",
+      "soundcloudId": "2329571708",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJZ2384159"
+    },
+    "duplicateSourceIds": [
+      "2329571708"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "602PZ4LaI-s",
+      "title": "Тень",
+      "start": 358,
+      "end": 545,
+      "duration": 187000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331571432",
+    "title": "Твоя страна",
+    "artists": "FACE",
+    "durationMs": 167818,
+    "album": "Ничего хорошего",
+    "releaseDate": "2023-09-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/tvoya-strana",
+      "soundcloudId": "2329571432",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJZ2384158"
+    },
+    "duplicateSourceIds": [
+      "2329571432"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "602PZ4LaI-s",
+      "title": "Твоя страна",
+      "start": 191,
+      "end": 358,
+      "duration": 167000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331570931",
+    "title": "Человек-Россия",
+    "artists": "FACE",
+    "durationMs": 120878,
+    "album": "Ничего хорошего",
+    "releaseDate": "2023-09-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/chelovek-rossiya",
+      "soundcloudId": "2329570931",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJZ2384164"
+    },
+    "duplicateSourceIds": [
+      "2329570931"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "602PZ4LaI-s",
+      "title": "Человек-Россия",
+      "start": 1212,
+      "end": 1336,
+      "duration": 124000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331570628",
+    "title": "Неврастеник",
+    "artists": "FACE",
+    "durationMs": 188770,
+    "album": "Ничего хорошего",
+    "releaseDate": "2023-09-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/nevrastenik",
+      "soundcloudId": "2329570628",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJZ2384161"
+    },
+    "duplicateSourceIds": [
+      "2329570628"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "602PZ4LaI-s",
+      "title": "Неврастеник",
+      "start": 701,
+      "end": 889,
+      "duration": 188000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331569422",
+    "title": "Смерть",
+    "artists": "FACE",
+    "durationMs": 190046,
+    "album": "Ничего хорошего",
+    "releaseDate": "2023-09-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/smert",
+      "soundcloudId": "2329569422",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJZ2384157"
+    },
+    "duplicateSourceIds": [
+      "2329569422"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "602PZ4LaI-s",
+      "title": "Смерть",
+      "start": 0,
+      "end": 191,
+      "duration": 191000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331569170",
+    "title": "Пробел",
+    "artists": "FACE",
+    "durationMs": 188826,
+    "album": "Ничего хорошего",
+    "releaseDate": "2023-09-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/probel",
+      "soundcloudId": "2329569170",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZNJZ2384163"
+    },
+    "duplicateSourceIds": [
+      "2329569170"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "602PZ4LaI-s",
+      "title": "Пробел",
+      "start": 1024,
+      "end": 1212,
+      "duration": 188000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001451481021",
+    "title": "Прада",
+    "artists": "FACE",
+    "durationMs": 149457,
+    "album": "Прада",
+    "releaseDate": "2023-02-10T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/prada",
+      "soundcloudId": "1449481021",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR2X42375269"
+    },
+    "duplicateSourceIds": [
+      "1449481021"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "-i4I04kP3Qs",
+      "title": "FACE - Прада",
+      "start": 0,
+      "end": 150,
+      "duration": 150000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001115924727",
+    "title": "ХЛОРГЕКСИДИН",
+    "artists": "FACE",
+    "durationMs": 168523,
+    "album": "KRAZY",
+    "releaseDate": "2021-08-27T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/lvpx5xde7zea",
+      "soundcloudId": "1113924727",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FRX452112100"
+    },
+    "duplicateSourceIds": [
+      "1113924727"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "SABunvhq2iQ",
+      "title": "ХЛОРГЕКСИДИН",
+      "start": 163,
+      "end": 332,
+      "duration": 169000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001115924511",
+    "title": "РОДИЛА",
+    "artists": "FACE",
+    "durationMs": 160031,
+    "album": "KRAZY",
+    "releaseDate": "2021-08-27T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/3xvsfvxlb1x8",
+      "soundcloudId": "1113924511",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FRX452112101"
+    },
+    "duplicateSourceIds": [
+      "1113924511"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "SABunvhq2iQ",
+      "title": "РОДИЛА",
+      "start": 332,
+      "end": 493,
+      "duration": 161000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001115924493",
+    "title": "ЯД",
+    "artists": "FACE",
+    "durationMs": 145523,
+    "album": "KRAZY",
+    "releaseDate": "2021-08-27T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/lawkbhbfldbm",
+      "soundcloudId": "1113924493",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FRX452112102"
+    },
+    "duplicateSourceIds": [
+      "1113924493"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "SABunvhq2iQ",
+      "title": "ЯД",
+      "start": 493,
+      "end": 637,
+      "duration": 144000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001115924160",
+    "title": "АМИРИ",
+    "artists": "FACE",
+    "durationMs": 162880,
+    "album": "KRAZY",
+    "releaseDate": "2021-08-27T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/u5snfwgoyhci",
+      "soundcloudId": "1113924160",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FRX452112099"
+    },
+    "duplicateSourceIds": [
+      "1113924160"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "SABunvhq2iQ",
+      "title": "АМИРИ",
+      "start": 1,
+      "end": 163,
+      "duration": 162000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001026932925",
+    "title": "Невзаимное Падение",
+    "artists": "FACE",
+    "durationMs": 173762,
+    "album": "Искренний",
+    "releaseDate": "2021-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/7avdgkkbmb7v",
+      "soundcloudId": "1024932925",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R2122990"
+    },
+    "duplicateSourceIds": [
+      "1024932925"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "siB3v_fVep4",
+      "title": "Невзаимное Падение",
+      "start": 946,
+      "end": 1119,
+      "duration": 173000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001026932733",
+    "title": "Пей",
+    "artists": "FACE",
+    "durationMs": 200434,
+    "album": "Искренний",
+    "releaseDate": "2021-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/b8ww2cfhwuke",
+      "soundcloudId": "1024932733",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R2122989"
+    },
+    "duplicateSourceIds": [
+      "1024932733"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "siB3v_fVep4",
+      "title": "Пей",
+      "start": 746,
+      "end": 946,
+      "duration": 200000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001026932586",
+    "title": "Расстояние",
+    "artists": "FACE",
+    "durationMs": 185476,
+    "album": "Искренний",
+    "releaseDate": "2021-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/8akukysydejk",
+      "soundcloudId": "1024932586",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R2122985"
+    },
+    "duplicateSourceIds": [
+      "1024932586"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "siB3v_fVep4",
+      "title": "Расстояние",
+      "start": 0,
+      "end": 185,
+      "duration": 185000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001026932577",
+    "title": "Через Шторм",
+    "artists": "FACE",
+    "durationMs": 211023,
+    "album": "Искренний",
+    "releaseDate": "2021-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/bqidtnoaxgg0",
+      "soundcloudId": "1024932577",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R2122992"
+    },
+    "duplicateSourceIds": [
+      "1024932577"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "siB3v_fVep4",
+      "title": "Через Шторм",
+      "start": 1280,
+      "end": 1491,
+      "duration": 211000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001026932403",
+    "title": "Коттон",
+    "artists": "FACE",
+    "durationMs": 160409,
+    "album": "Искренний",
+    "releaseDate": "2021-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/tczoa9emayft",
+      "soundcloudId": "1024932403",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R2122991"
+    },
+    "duplicateSourceIds": [
+      "1024932403"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "siB3v_fVep4",
+      "title": "Коттон",
+      "start": 1119,
+      "end": 1280,
+      "duration": 161000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001026932022",
+    "title": "Домино",
+    "artists": "FACE",
+    "durationMs": 198038,
+    "album": "Искренний",
+    "releaseDate": "2021-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/mdmxlozaevo5",
+      "soundcloudId": "1024932022",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R2122987"
+    },
+    "duplicateSourceIds": [
+      "1024932022"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "siB3v_fVep4",
+      "title": "Домино",
+      "start": 358,
+      "end": 556,
+      "duration": 198000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001026931830",
+    "title": "Статус",
+    "artists": "FACE",
+    "durationMs": 186737,
+    "album": "Искренний",
+    "releaseDate": "2021-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/llhktxeiqjbx",
+      "soundcloudId": "1024931830",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R2122993"
+    },
+    "duplicateSourceIds": [
+      "1024931830"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "siB3v_fVep4",
+      "title": "Статус",
+      "start": 1491,
+      "end": 1678,
+      "duration": 187000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001026931554",
+    "title": "ДНК",
+    "artists": "FACE",
+    "durationMs": 173258,
+    "album": "Искренний",
+    "releaseDate": "2021-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/uqmjzgj86tyd",
+      "soundcloudId": "1024931554",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R2122986"
+    },
+    "duplicateSourceIds": [
+      "1024931554"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "siB3v_fVep4",
+      "title": "ДНК",
+      "start": 185,
+      "end": 358,
+      "duration": 173000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001026931236",
+    "title": "Истерика",
+    "artists": "FACE",
+    "durationMs": 190568,
+    "album": "Искренний",
+    "releaseDate": "2021-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/pyoh9sbzkzgb",
+      "soundcloudId": "1024931236",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R2122988"
+    },
+    "duplicateSourceIds": [
+      "1024931236"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "siB3v_fVep4",
+      "title": "Истерика",
+      "start": 556,
+      "end": 746,
+      "duration": 190000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001013018235",
+    "title": "Говорят",
+    "artists": "FACE",
+    "durationMs": 149386,
+    "album": "Варвар",
+    "releaseDate": "2021-03-19T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/4ydub2mvsj44",
+      "soundcloudId": "1011018235",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR2X42158472"
+    },
+    "duplicateSourceIds": [
+      "1011018235"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "dmmpqKI-afM",
+      "title": "Говорят",
+      "start": 747,
+      "end": 896,
+      "duration": 149000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001013018193",
+    "title": "Бизнес",
+    "artists": "FACE",
+    "durationMs": 204523,
+    "album": "Варвар",
+    "releaseDate": "2021-03-19T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/6fvpasd3vvlo",
+      "soundcloudId": "1011018193",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR2X42158470"
+    },
+    "duplicateSourceIds": [
+      "1011018193"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "dmmpqKI-afM",
+      "title": "Бизнес",
+      "start": 391,
+      "end": 596,
+      "duration": 205000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001013018001",
+    "title": "Солдат",
+    "artists": "FACE",
+    "durationMs": 151558,
+    "album": "Варвар",
+    "releaseDate": "2021-03-19T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/tbo4y5i3flzq",
+      "soundcloudId": "1011018001",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR2X42158471"
+    },
+    "duplicateSourceIds": [
+      "1011018001"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "dmmpqKI-afM",
+      "title": "Солдат",
+      "start": 596,
+      "end": 747,
+      "duration": 151000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001013017608",
+    "title": "Ван Дейк",
+    "artists": "FACE",
+    "durationMs": 188407,
+    "album": "Варвар",
+    "releaseDate": "2021-03-19T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/vrlzqzo1eh3f",
+      "soundcloudId": "1011017608",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR2X42158469"
+    },
+    "duplicateSourceIds": [
+      "1011017608"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "dmmpqKI-afM",
+      "title": "Ван Дейк",
+      "start": 203,
+      "end": 391,
+      "duration": 188000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001013017389",
+    "title": "Варвар",
+    "artists": "FACE",
+    "durationMs": 207754,
+    "album": "Варвар",
+    "releaseDate": "2021-03-19T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/g9cgydj6rc0y",
+      "soundcloudId": "1011017389",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR2X42158473"
+    },
+    "duplicateSourceIds": [
+      "1011017389"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "dmmpqKI-afM",
+      "title": "Варвар",
+      "start": 896,
+      "end": 1105,
+      "duration": 209000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001013017380",
+    "title": "Факт",
+    "artists": "FACE",
+    "durationMs": 202623,
+    "album": "Варвар",
+    "releaseDate": "2021-03-19T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/abvswi7uen3h",
+      "soundcloudId": "1011017380",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR2X42158468"
+    },
+    "duplicateSourceIds": [
+      "1011017380"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "dmmpqKI-afM",
+      "title": "Факт",
+      "start": 0,
+      "end": 203,
+      "duration": 203000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000995440941",
+    "title": "В новых адиках",
+    "artists": "FACE",
+    "durationMs": 154023,
+    "album": "Жизнь удалась",
+    "releaseDate": "2021-02-26T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/dusqe1l6ryxz",
+      "soundcloudId": "993440941",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "DGA072156348"
+    },
+    "duplicateSourceIds": [
+      "993440941"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "Kemw548CDe4",
+      "title": "В Новых Адиках",
+      "start": 0,
+      "end": 150,
+      "duration": 150000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000995440845",
+    "title": "Маленькая телка",
+    "artists": "FACE",
+    "durationMs": 161258,
+    "album": "Жизнь удалась",
+    "releaseDate": "2021-02-26T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/kqqbqujztyyv",
+      "soundcloudId": "993440845",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "DGA072156346"
+    },
+    "duplicateSourceIds": [
+      "993440845"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "Kemw548CDe4",
+      "title": "Маленькая Телка",
+      "start": 290,
+      "end": 450,
+      "duration": 160000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000995440677",
+    "title": "Плачу",
+    "artists": "FACE",
+    "durationMs": 142189,
+    "album": "Жизнь удалась",
+    "releaseDate": "2021-02-26T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/dhomamddpf74",
+      "soundcloudId": "993440677",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "DGA072156347"
+    },
+    "duplicateSourceIds": [
+      "993440677"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "Kemw548CDe4",
+      "title": "Плачу",
+      "start": 150,
+      "end": 290,
+      "duration": 140000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000995440317",
+    "title": "Рэйман",
+    "artists": "FACE",
+    "durationMs": 152189,
+    "album": "Жизнь удалась",
+    "releaseDate": "2021-02-26T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/r7hyeinr3flr",
+      "soundcloudId": "993440317",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "DGA072156349"
+    },
+    "duplicateSourceIds": [
+      "993440317",
+      "947844166"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "Kemw548CDe4",
+      "title": "Рэйман",
+      "start": 450,
+      "end": 605,
+      "duration": 155000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000909564003",
+    "title": "Просто",
+    "artists": "FACE",
+    "durationMs": 159273,
+    "album": "Просто",
+    "releaseDate": "2020-10-09T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/ppklwawtrkhi",
+      "soundcloudId": "907564003",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FRX872026210"
+    },
+    "duplicateSourceIds": [
+      "907564003"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "RYp-n5T8Dlw",
+      "title": "FACE - ПРОСТО",
+      "start": 0,
+      "end": 159,
+      "duration": 159000,
+      "channel": "Cameron Kassen",
+      "channelId": "UCQNX1AF0hbRLaBJEdj7PukA"
+    }
+  },
+  {
+    "id": "600000907637253",
+    "title": "Пусси",
+    "artists": "FACE",
+    "durationMs": 111773,
+    "album": "Пусси",
+    "releaseDate": "2020-10-07T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/3nquvrteahfq",
+      "soundcloudId": "905637253",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FRX872037356"
+    },
+    "duplicateSourceIds": [
+      "905637253"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "7c6zZipJTog",
+      "title": "FACE   Пусси (2020)",
+      "start": 0,
+      "end": 111,
+      "duration": 111000,
+      "channel": "МУЗЫКА FAN",
+      "channelId": "UCYsLI4hH0S4ky-5cqcR6icQ"
+    }
+  },
+  {
+    "id": "600000849333390",
+    "title": "Надежда",
+    "artists": "FACE",
+    "durationMs": 199023,
+    "album": "Надежда",
+    "releaseDate": "2020-07-07T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/cmck0ewm5nlu",
+      "soundcloudId": "847333390",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FRX202037593"
+    },
+    "duplicateSourceIds": [
+      "847333390"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "F-wyZ3tdBVE",
+      "title": "FACE - Надежда",
+      "start": 0,
+      "end": 199,
+      "duration": 199000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCNuTcETqlIqprZHXo_YP2KA"
+    }
+  },
+  {
+    "id": "600000001000070",
+    "title": "КРЕПОСТНАЯ",
+    "artists": "FACE",
+    "durationMs": 150737,
+    "album": "12",
+    "releaseDate": "2019-10-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/u9vsjlx2vh20",
+      "soundcloudId": "825774238",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1949089"
+    },
+    "duplicateSourceIds": [
+      "825774238"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "qg5lS7SDHtY",
+      "title": "Крепостная",
+      "start": 1206,
+      "end": 1357,
+      "duration": 151000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000068",
+    "title": "БЕДНОМУ",
+    "artists": "FACE",
+    "durationMs": 170835,
+    "album": "12",
+    "releaseDate": "2019-10-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/exbqabkgax4d",
+      "soundcloudId": "825774190",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1949087"
+    },
+    "duplicateSourceIds": [
+      "825774190"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "qg5lS7SDHtY",
+      "title": "Бедному",
+      "start": 858,
+      "end": 1029,
+      "duration": 171000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000071",
+    "title": "ВОСХИТИТЕЛЬНО",
+    "artists": "FACE",
+    "durationMs": 192699,
+    "album": "12",
+    "releaseDate": "2019-10-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/aw1mxkl1hmze",
+      "soundcloudId": "825773965",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1949090"
+    },
+    "duplicateSourceIds": [
+      "825773965"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "qg5lS7SDHtY",
+      "title": "Восхитительно",
+      "start": 1357,
+      "end": 1549,
+      "duration": 192000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000066",
+    "title": "ДРУЗЬЯ",
+    "artists": "FACE",
+    "durationMs": 154230,
+    "album": "12",
+    "releaseDate": "2019-10-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/wqdsljlywdwz",
+      "soundcloudId": "825773797",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1949085"
+    },
+    "duplicateSourceIds": [
+      "825773797"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "qg5lS7SDHtY",
+      "title": "Друзья",
+      "start": 457,
+      "end": 612,
+      "duration": 155000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000063",
+    "title": "ВЫХОДИ",
+    "artists": "FACE",
+    "durationMs": 161055,
+    "album": "12",
+    "releaseDate": "2019-10-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/7tq59iirbacx",
+      "soundcloudId": "825773524",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1949082"
+    },
+    "duplicateSourceIds": [
+      "825773524"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "qg5lS7SDHtY",
+      "title": "Выходи",
+      "start": 0,
+      "end": 161,
+      "duration": 161000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000067",
+    "title": "ПРОВОД",
+    "artists": "FACE",
+    "durationMs": 246172,
+    "album": "12",
+    "releaseDate": "2019-10-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/vb9q7zrghjub",
+      "soundcloudId": "825773383",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1949086"
+    },
+    "duplicateSourceIds": [
+      "825773383"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "qg5lS7SDHtY",
+      "title": "Провод",
+      "start": 612,
+      "end": 858,
+      "duration": 246000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000069",
+    "title": "СНЕГОХОД",
+    "artists": "FACE",
+    "durationMs": 177023,
+    "album": "12",
+    "releaseDate": "2019-10-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/jplutdrsfidw",
+      "soundcloudId": "825773056",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1949088"
+    },
+    "duplicateSourceIds": [
+      "825773056"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "qg5lS7SDHtY",
+      "title": "Снегоход",
+      "start": 1029,
+      "end": 1206,
+      "duration": 177000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000065",
+    "title": "МИСТЕР",
+    "artists": "FACE",
+    "durationMs": 127474,
+    "album": "12",
+    "releaseDate": "2019-10-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/2gqc2mljeeo2",
+      "soundcloudId": "825773047",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1949084"
+    },
+    "duplicateSourceIds": [
+      "825773047"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "qg5lS7SDHtY",
+      "title": "Мистер",
+      "start": 161,
+      "end": 288,
+      "duration": 127000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000064",
+    "title": "ЛАБИРИНТ",
+    "artists": "FACE",
+    "durationMs": 169153,
+    "album": "12",
+    "releaseDate": "2019-10-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/lzxxtemwwz0l",
+      "soundcloudId": "825773038",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1949083"
+    },
+    "duplicateSourceIds": [
+      "825773038"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "qg5lS7SDHtY",
+      "title": "Лабиринт",
+      "start": 288,
+      "end": 457,
+      "duration": 169000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827774184",
+    "title": "СВЯЩЕННИК",
+    "artists": "FACE",
+    "durationMs": 195715,
+    "album": "ПОЧЕМУ ЭТО ЛУЧШЕ, ЧЕМ ТВОЙ ПОЛНОЦЕННЫЙ АЛЬБОМ?",
+    "releaseDate": "2019-09-24T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/xui52ngsowgu",
+      "soundcloudId": "825774184",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1947830"
+    },
+    "duplicateSourceIds": [
+      "825774184"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "XJwmd2Hq1zU",
+      "title": "Священник",
+      "start": 151,
+      "end": 347,
+      "duration": 196000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827773473",
+    "title": "АКСЕССУАР",
+    "artists": "FACE",
+    "durationMs": 151184,
+    "album": "ПОЧЕМУ ЭТО ЛУЧШЕ, ЧЕМ ТВОЙ ПОЛНОЦЕННЫЙ АЛЬБОМ?",
+    "releaseDate": "2019-09-24T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/z7fmcxp77zmu",
+      "soundcloudId": "825773473",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1947829"
+    },
+    "duplicateSourceIds": [
+      "825773473"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "XJwmd2Hq1zU",
+      "title": "Аксессуар",
+      "start": 0,
+      "end": 151,
+      "duration": 151000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000049",
+    "title": "СПАСАТЕЛЬНЫЙ КРУГ",
+    "artists": "FACE",
+    "durationMs": 153279,
+    "album": "SLIME",
+    "releaseDate": "2019-02-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/uvuzex8lozzg",
+      "soundcloudId": "825774115",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR10S1930097"
+    },
+    "duplicateSourceIds": [
+      "825774115"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "UEQMH7oHE3A",
+      "title": "СПАСАТЕЛЬНЫЙ КРУГ",
+      "start": 445,
+      "end": 599,
+      "duration": 154000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000046",
+    "title": "ПОДРУГА ПОДРУГ",
+    "artists": "FACE",
+    "durationMs": 164944,
+    "album": "SLIME",
+    "releaseDate": "2019-02-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/r36fr5xpkxp8",
+      "soundcloudId": "825774082",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR10S1930094"
+    },
+    "duplicateSourceIds": [
+      "825774082"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "UEQMH7oHE3A",
+      "title": "ПОДРУГА ПОДРУГ",
+      "start": 0,
+      "end": 163,
+      "duration": 163000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000053",
+    "title": "WOOF",
+    "artists": "FACE",
+    "durationMs": 153666,
+    "album": "SLIME",
+    "releaseDate": "2019-02-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/woof",
+      "soundcloudId": "825773923",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR10S1930101"
+    },
+    "duplicateSourceIds": [
+      "825773923"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "UEQMH7oHE3A",
+      "title": "WOOF",
+      "start": 1134,
+      "end": 1288,
+      "duration": 154000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000052",
+    "title": "ЭТО FACE",
+    "artists": "FACE",
+    "durationMs": 203473,
+    "album": "SLIME",
+    "releaseDate": "2019-02-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/face",
+      "soundcloudId": "825773851",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR10S1930100"
+    },
+    "duplicateSourceIds": [
+      "825773851"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "UEQMH7oHE3A",
+      "title": "ЭТО FACE",
+      "start": 931,
+      "end": 1134,
+      "duration": 203000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000054",
+    "title": "SLIME",
+    "artists": "FACE",
+    "durationMs": 213356,
+    "album": "SLIME",
+    "releaseDate": "2019-02-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/slime",
+      "soundcloudId": "825773674",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR10S1930102"
+    },
+    "duplicateSourceIds": [
+      "825773674"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "UEQMH7oHE3A",
+      "title": "SLIME",
+      "start": 1288,
+      "end": 1501,
+      "duration": 213000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000047",
+    "title": "РЫТЬ",
+    "artists": "FACE",
+    "durationMs": 141936,
+    "album": "SLIME",
+    "releaseDate": "2019-02-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/j0msgv8yvzrs",
+      "soundcloudId": "825773656",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR10S1930095"
+    },
+    "duplicateSourceIds": [
+      "825773656"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "UEQMH7oHE3A",
+      "title": "РЫТЬ",
+      "start": 163,
+      "end": 305,
+      "duration": 142000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000050",
+    "title": "МОЙ КАЛАШНИКОВ",
+    "artists": "FACE",
+    "durationMs": 148444,
+    "album": "МОЙ КАЛАШНИКОВ",
+    "releaseDate": "2019-01-28T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/rz1tgk30dnz5",
+      "soundcloudId": "825773554",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR10S1921592"
+    },
+    "duplicateSourceIds": [
+      "825773479",
+      "825773554"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "UEQMH7oHE3A",
+      "title": "МОЙ КАЛАШНИКОВ",
+      "start": 599,
+      "end": 748,
+      "duration": 149000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000048",
+    "title": "PAWS",
+    "artists": "FACE",
+    "durationMs": 140940,
+    "album": "SLIME",
+    "releaseDate": "2019-02-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/paws",
+      "soundcloudId": "825773428",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR10S1930096"
+    },
+    "duplicateSourceIds": [
+      "825773428"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "UEQMH7oHE3A",
+      "title": "PAWS",
+      "start": 305,
+      "end": 445,
+      "duration": 140000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000051",
+    "title": "ОНА ХОЧЕТ МЕНЯ",
+    "artists": "FACE",
+    "durationMs": 183356,
+    "album": "SLIME",
+    "releaseDate": "2019-02-01T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/t45j0tiyzzwk",
+      "soundcloudId": "825773128",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR10S1930099"
+    },
+    "duplicateSourceIds": [
+      "825773128"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "UEQMH7oHE3A",
+      "title": "ОНА ХОЧЕТ МЕНЯ",
+      "start": 748,
+      "end": 931,
+      "duration": 183000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827773203",
+    "title": "SOUTHSIDE BABY",
+    "artists": "FACE",
+    "durationMs": 111398,
+    "album": "SOUTHSIDE BABY",
+    "releaseDate": "2019-01-21T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/southside-baby",
+      "soundcloudId": "825773203",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR10S1911839"
+    },
+    "duplicateSourceIds": [
+      "825773203"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "GF_q9_fcydo",
+      "title": "FACE - SOUTHSIDE BABY",
+      "start": 0,
+      "end": 112,
+      "duration": 112000
+    }
+  },
+  {
+    "id": "600000827773980",
+    "title": "ЗЕМФИРА",
+    "artists": "FACE",
+    "durationMs": 137031,
+    "album": "ЗЕМФИРА",
+    "releaseDate": "2018-11-12T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/kqy6he7k6cvf",
+      "soundcloudId": "825773980",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1892043"
+    },
+    "duplicateSourceIds": [
+      "825773980"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "wo9cy4Wd5RE",
+      "title": "FACE - ЗЕМФИРА",
+      "start": 0,
+      "end": 138,
+      "duration": 138000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827774199",
+    "title": "24 на 7",
+    "artists": "FACE",
+    "durationMs": 189280,
+    "album": "24 на 7",
+    "releaseDate": "2017-11-18T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/24-7",
+      "soundcloudId": "825774199",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR10S1820474"
+    },
+    "duplicateSourceIds": [
+      "357356375",
+      "825774199"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "O7heDmZV-JY",
+      "title": "FACE - 24 на 7 (prod. by Yusei)",
+      "start": 0,
+      "end": 190,
+      "duration": 190000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827772909",
+    "title": "Плётка",
+    "artists": "FACE",
+    "durationMs": 170149,
+    "album": "NO LOVE",
+    "releaseDate": "2017-09-10T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/2hxqyjn6fyrz",
+      "soundcloudId": "825772909",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1786704"
+    },
+    "duplicateSourceIds": [
+      "341760770",
+      "825772909"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "_nBtA606OTY",
+      "title": "Плётка",
+      "start": 1229,
+      "end": 1400,
+      "duration": 171000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827772954",
+    "title": "Где тебя нет",
+    "artists": "FACE",
+    "durationMs": 111905,
+    "album": "NO LOVE",
+    "releaseDate": "2017-09-10T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/k4kwpriycirf",
+      "soundcloudId": "825772954",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1786695"
+    },
+    "duplicateSourceIds": [
+      "341759907",
+      "825772954"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "_nBtA606OTY",
+      "title": "Где Тебя Нет",
+      "start": 0,
+      "end": 111,
+      "duration": 111000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827773995",
+    "title": "Я ебал твою телку",
+    "artists": "FACE",
+    "durationMs": 166979,
+    "album": "NO LOVE",
+    "releaseDate": "2017-09-10T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/coac6jdw38l3",
+      "soundcloudId": "825773995",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1786696"
+    },
+    "duplicateSourceIds": [
+      "341759821",
+      "825773995"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "_nBtA606OTY",
+      "title": "Я Ебал Твою Тёлку",
+      "start": 111,
+      "end": 278,
+      "duration": 167000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827773371",
+    "title": "Номер три",
+    "artists": "FACE",
+    "durationMs": 151326,
+    "album": "NO LOVE",
+    "releaseDate": "2017-09-10T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/pt15kziq1m5a",
+      "soundcloudId": "825773371",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1786697"
+    },
+    "duplicateSourceIds": [
+      "341759778",
+      "825773371"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "_nBtA606OTY",
+      "title": "Номер Три",
+      "start": 278,
+      "end": 430,
+      "duration": 152000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827773002",
+    "title": "Красной помадой",
+    "artists": "FACE",
+    "durationMs": 248012,
+    "album": "NO LOVE",
+    "releaseDate": "2017-09-10T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/mbb0bogizskn",
+      "soundcloudId": "825773002",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1786698"
+    },
+    "duplicateSourceIds": [
+      "341759747",
+      "825773002"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "_nBtA606OTY",
+      "title": "Красной Помадой",
+      "start": 430,
+      "end": 678,
+      "duration": 248000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827773632",
+    "title": "Pull Up",
+    "artists": "FACE",
+    "durationMs": 150966,
+    "album": "NO LOVE",
+    "releaseDate": "2017-09-10T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/pull-up",
+      "soundcloudId": "825773632",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1786699"
+    },
+    "duplicateSourceIds": [
+      "341759716",
+      "825773632"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "_nBtA606OTY",
+      "title": "Pull Up",
+      "start": 678,
+      "end": 829,
+      "duration": 151000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827773008",
+    "title": "Восемнадцать",
+    "artists": "FACE",
+    "durationMs": 130924,
+    "album": "NO LOVE",
+    "releaseDate": "2017-09-10T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/bmp9pv0rt2to",
+      "soundcloudId": "825773008",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1786700"
+    },
+    "duplicateSourceIds": [
+      "341759674",
+      "825773008"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "_nBtA606OTY",
+      "title": "Восемнадцать",
+      "start": 829,
+      "end": 960,
+      "duration": 131000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827773467",
+    "title": "Ты и сигареты",
+    "artists": "FACE",
+    "durationMs": 146737,
+    "album": "NO LOVE",
+    "releaseDate": "2017-09-10T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/4vk6b7ridio5",
+      "soundcloudId": "825773467",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1786701"
+    },
+    "duplicateSourceIds": [
+      "341759658",
+      "825773467"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "_nBtA606OTY",
+      "title": "Ты И Сигареты",
+      "start": 960,
+      "end": 1107,
+      "duration": 147000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827773434",
+    "title": "Клетка",
+    "artists": "FACE",
+    "durationMs": 97904,
+    "album": "NO LOVE",
+    "releaseDate": "2017-09-10T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/x7s3d9cqelky",
+      "soundcloudId": "825773434",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1786702"
+    },
+    "duplicateSourceIds": [
+      "341759510",
+      "825773434"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "_nBtA606OTY",
+      "title": "Клетка",
+      "start": 1107,
+      "end": 1204,
+      "duration": 97000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827773353",
+    "title": "Enter the Void",
+    "artists": "FACE",
+    "durationMs": 24557,
+    "album": "NO LOVE",
+    "releaseDate": "2017-09-10T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/enter-the-void",
+      "soundcloudId": "825773353",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1786703"
+    },
+    "duplicateSourceIds": [
+      "341758826",
+      "825773353"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "_nBtA606OTY",
+      "title": "Enter The Void",
+      "start": 1204,
+      "end": 1229,
+      "duration": 25000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827773944",
+    "title": "Я роняю запад",
+    "artists": "FACE",
+    "durationMs": 117339,
+    "album": "Я роняю запад",
+    "releaseDate": "2017-07-16T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/rypvwlmrmuzt",
+      "soundcloudId": "825773944",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1790737"
+    },
+    "duplicateSourceIds": [
+      "333442835",
+      "825773944"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "aXW3th2BvLU",
+      "title": "Face-Я роняю запад",
+      "start": 0,
+      "end": 118,
+      "duration": 118000,
+      "channel": "Gold King",
+      "channelId": "UCkbA9lW21IDLXeJ16lYFPfA"
+    }
+  },
+  {
+    "id": "600000827773107",
+    "title": "BABY",
+    "artists": "FACE",
+    "durationMs": 152447,
+    "album": "BABY",
+    "releaseDate": "2017-06-25T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/baby",
+      "soundcloudId": "825773107",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1790738"
+    },
+    "duplicateSourceIds": [
+      "329972315",
+      "825773107"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "6YNSar9YQ5E",
+      "title": "FACE - BABY",
+      "start": 0,
+      "end": 153,
+      "duration": 153000
+    }
+  },
+  {
+    "id": "600000001000093",
+    "title": "БУРГЕР",
+    "artists": "FACE",
+    "durationMs": 140274,
+    "album": "Бургер",
+    "releaseDate": "2017-06-07T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/t7s5m9nfnm1z",
+      "soundcloudId": "825772999",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1790724"
+    },
+    "duplicateSourceIds": [
+      "327013020",
+      "825772999"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "Ov_WqPa-Bbc",
+      "title": "FACE - БУРГЕР [Новый трек]",
+      "start": 0,
+      "end": 141,
+      "duration": 141000,
+      "channel": "Новый РЭП",
+      "channelId": "UCKPrKRVpeVwjYaLm8GMAvmw"
+    }
+  },
+  {
+    "id": "600000001000167",
+    "title": "Жизнь",
+    "artists": "FACE",
+    "durationMs": 123605,
+    "album": "",
+    "releaseDate": null,
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/zhizn-prod-by-fifty-grand",
+      "soundcloudId": "316726375",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": null
+    },
+    "duplicateSourceIds": [
+      "316726375"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "8jrqRguPp1U",
+      "title": "Жизнь",
+      "start": 0,
+      "end": 124,
+      "duration": 124000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827772948",
+    "title": "Твоя тёплая постель",
+    "artists": "FACE",
+    "durationMs": 80451,
+    "album": "Hate Love",
+    "releaseDate": "2017-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/4pyu8vxghhxb",
+      "soundcloudId": "825772948",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1796965"
+    },
+    "duplicateSourceIds": [
+      "316726346",
+      "825772948"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "8jrqRguPp1U",
+      "title": "Твоя Теплая Постель",
+      "start": 124,
+      "end": 204,
+      "duration": 80000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827773131",
+    "title": "Десять пенсий",
+    "artists": "FACE",
+    "durationMs": 130606,
+    "album": "Hate Love",
+    "releaseDate": "2017-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/nehcory2wdk2",
+      "soundcloudId": "825773131",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1796967"
+    },
+    "duplicateSourceIds": [
+      "316726290",
+      "825773131"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "8jrqRguPp1U",
+      "title": "Десять Пенсий",
+      "start": 385,
+      "end": 515,
+      "duration": 130000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827773602",
+    "title": "Золото на моей шее",
+    "artists": "FACE",
+    "durationMs": 192177,
+    "album": "Hate Love",
+    "releaseDate": "2017-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/l9ijr94n56xf",
+      "soundcloudId": "825773602",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1796968"
+    },
+    "duplicateSourceIds": [
+      "316726257",
+      "825773602"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "8jrqRguPp1U",
+      "title": "Золото На Моей Шее",
+      "start": 515,
+      "end": 706,
+      "duration": 191000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000165",
+    "title": "Антидепрессант",
+    "artists": "FACE",
+    "durationMs": 120261,
+    "album": "",
+    "releaseDate": null,
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/antidepressant-prod-by-vessels",
+      "soundcloudId": "316726172",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": null
+    },
+    "duplicateSourceIds": [
+      "316726172"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "8jrqRguPp1U",
+      "title": "Антидепрессант",
+      "start": 706,
+      "end": 826,
+      "duration": 120000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827773380",
+    "title": "Фестиваль красок",
+    "artists": "FACE",
+    "durationMs": 96960,
+    "album": "Hate Love",
+    "releaseDate": "2017-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/v0fyhru0fhja",
+      "soundcloudId": "825773380",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1796970"
+    },
+    "duplicateSourceIds": [
+      "316726146",
+      "825773380"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "8jrqRguPp1U",
+      "title": "Фестиваль Красок",
+      "start": 826,
+      "end": 925,
+      "duration": 99000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827774097",
+    "title": "Дружбы не бывает",
+    "artists": "FACE",
+    "durationMs": 158923,
+    "album": "Hate Love",
+    "releaseDate": "2017-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/w0jcmwkmymk9",
+      "soundcloudId": "825774097",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1796971"
+    },
+    "duplicateSourceIds": [
+      "316726095",
+      "825774097"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "8jrqRguPp1U",
+      "title": "Дружбы Не Бывает",
+      "start": 925,
+      "end": 1082,
+      "duration": 157000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827774169",
+    "title": "Два замка (Разговор с Лизой)",
+    "artists": "FACE",
+    "durationMs": 116160,
+    "album": "Hate Love",
+    "releaseDate": "2017-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/h4t0bllctcca",
+      "soundcloudId": "825774169",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1796972"
+    },
+    "duplicateSourceIds": [
+      "316725955",
+      "825774169"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "ZCKOvBHoCRg",
+      "title": "FACE – Два Замка (Разговор С Лизой) (prod. by Ezra)",
+      "start": 0,
+      "end": 117,
+      "duration": 117000,
+      "channel": "Face Music",
+      "channelId": "UCdmPmwAzVzm9pFNoQHZa5Kw"
+    }
+  },
+  {
+    "id": "600000827772936",
+    "title": "Я нормальный",
+    "artists": "FACE",
+    "durationMs": 136823,
+    "album": "Hate Love",
+    "releaseDate": "2017-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/hah34rf4ryms",
+      "soundcloudId": "825772936",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1796973"
+    },
+    "duplicateSourceIds": [
+      "316725916",
+      "825772936"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "8jrqRguPp1U",
+      "title": "Я Нормальный",
+      "start": 1198,
+      "end": 1335,
+      "duration": 137000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827773983",
+    "title": "Даёт",
+    "artists": "FACE",
+    "durationMs": 105920,
+    "album": "Hate Love",
+    "releaseDate": "2017-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/gkqe2dax6gv6",
+      "soundcloudId": "825773983",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1796974"
+    },
+    "duplicateSourceIds": [
+      "316725874",
+      "825773983"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "8jrqRguPp1U",
+      "title": "Даёт",
+      "start": 1335,
+      "end": 1441,
+      "duration": 106000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827773647",
+    "title": "Вместо мозга вода",
+    "artists": "FACE",
+    "durationMs": 89097,
+    "album": "Hate Love",
+    "releaseDate": "2017-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/yrwwovri2ssj",
+      "soundcloudId": "825773647",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1796975"
+    },
+    "duplicateSourceIds": [
+      "316725833",
+      "825773647"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "8jrqRguPp1U",
+      "title": "Вместо Мозга Вода",
+      "start": 1441,
+      "end": 1533,
+      "duration": 92000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000162",
+    "title": "В комнатах тьмы",
+    "artists": "FACE",
+    "durationMs": 178567,
+    "album": "Hate Love",
+    "releaseDate": "2017-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/lmabhzbgtcer",
+      "soundcloudId": "825773899",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1796977"
+    },
+    "duplicateSourceIds": [
+      "316725572",
+      "825773899"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "8jrqRguPp1U",
+      "title": "В Комнатах Тьмы",
+      "start": 1661,
+      "end": 1840,
+      "duration": 179000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000318725488",
+    "title": "Смерть",
+    "artists": "FACE",
+    "durationMs": 166733,
+    "album": "",
+    "releaseDate": null,
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/smert-prod-by-fifty-grand",
+      "soundcloudId": "316725488",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": null
+    },
+    "duplicateSourceIds": [
+      "316725488"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "8jrqRguPp1U",
+      "title": "Смерть",
+      "start": 1840,
+      "end": 2007,
+      "duration": 167000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000163",
+    "title": "Жизнь после смерти",
+    "artists": "FACE",
+    "durationMs": 23608,
+    "album": "Hate Love",
+    "releaseDate": "2017-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/i2tmxkubgdvg",
+      "soundcloudId": "825773575",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1796979"
+    },
+    "duplicateSourceIds": [
+      "316725434",
+      "825773575"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "8jrqRguPp1U",
+      "title": "Жизнь После Смерти",
+      "start": 2007,
+      "end": 2031,
+      "duration": 24000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000164",
+    "title": "Дик пик (Бонус-трек)",
+    "artists": "FACE",
+    "durationMs": 192647,
+    "album": "Hate Love",
+    "releaseDate": "2017-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/3tws1kygt5ls",
+      "soundcloudId": "825773320",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1796980"
+    },
+    "duplicateSourceIds": [
+      "316725358",
+      "825773320"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "8jrqRguPp1U",
+      "title": "Дик Пик",
+      "start": 2031,
+      "end": 2224,
+      "duration": 193000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827772921",
+    "title": "Лиза",
+    "artists": "FACE",
+    "durationMs": 180369,
+    "album": "Hate Love",
+    "releaseDate": "2017-04-08T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/mbwms1lafcup",
+      "soundcloudId": "825772921",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1796966"
+    },
+    "duplicateSourceIds": [
+      "825772921"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "8jrqRguPp1U",
+      "title": "Лиза",
+      "start": 204,
+      "end": 385,
+      "duration": 181000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000073",
+    "title": "Night Fever",
+    "artists": "FACE",
+    "durationMs": 162501,
+    "album": "",
+    "releaseDate": null,
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/1night-fever-prod-by-mlj-tha-beatmaker",
+      "soundcloudId": "302532003",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": null
+    },
+    "duplicateSourceIds": [
+      "302532003"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "fNtdrq_YCx4",
+      "title": "Night Fever",
+      "start": 0,
+      "end": 162,
+      "duration": 162000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000074",
+    "title": "PSP",
+    "artists": "FACE",
+    "durationMs": 127680,
+    "album": "REVENGE",
+    "releaseDate": "2017-01-13T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/psp",
+      "soundcloudId": "825773572",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R1882936"
+    },
+    "duplicateSourceIds": [
+      "302531997",
+      "825773572"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "fNtdrq_YCx4",
+      "title": "PSP",
+      "start": 162,
+      "end": 290,
+      "duration": 128000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000075",
+    "title": "Забирай всё что хочешь",
+    "artists": "FACE",
+    "durationMs": 204924,
+    "album": "REVENGE",
+    "releaseDate": "2017-01-13T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/zsnu9i4j5t6a",
+      "soundcloudId": "825773578",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R1882937"
+    },
+    "duplicateSourceIds": [
+      "302531990",
+      "825773578"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "fNtdrq_YCx4",
+      "title": "Забирай Всё Что Хочешь",
+      "start": 290,
+      "end": 495,
+      "duration": 205000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000076",
+    "title": "Supreme X Vetements",
+    "artists": "FACE",
+    "durationMs": 124963,
+    "album": "REVENGE",
+    "releaseDate": "2017-01-13T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/supreme-x-vetements",
+      "soundcloudId": "825773827",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R1882938"
+    },
+    "duplicateSourceIds": [
+      "302531982",
+      "825773827"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "fNtdrq_YCx4",
+      "title": "Supreme x Vetements",
+      "start": 495,
+      "end": 619,
+      "duration": 124000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000077",
+    "title": "Тысячи птиц",
+    "artists": "FACE",
+    "durationMs": 164539,
+    "album": "REVENGE",
+    "releaseDate": "2017-01-13T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/z40bl0mezpar",
+      "soundcloudId": "825773080",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R1882939"
+    },
+    "duplicateSourceIds": [
+      "302531975",
+      "825773080"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "fNtdrq_YCx4",
+      "title": "Тысячи Птиц",
+      "start": 619,
+      "end": 784,
+      "duration": 165000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000078",
+    "title": "Vlone",
+    "artists": "FACE",
+    "durationMs": 143092,
+    "album": "",
+    "releaseDate": null,
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/6vlone-prod-by-stunnah-beatz",
+      "soundcloudId": "302531968",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": null
+    },
+    "duplicateSourceIds": [
+      "302531968",
+      "285422032"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "fNtdrq_YCx4",
+      "title": "VLONE",
+      "start": 784,
+      "end": 927,
+      "duration": 143000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000079",
+    "title": "Я бы умер",
+    "artists": "FACE",
+    "durationMs": 192229,
+    "album": "REVENGE",
+    "releaseDate": "2017-01-13T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/egdxktwniqji",
+      "soundcloudId": "825772930",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R1882941"
+    },
+    "duplicateSourceIds": [
+      "302531962",
+      "825772930"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "fNtdrq_YCx4",
+      "title": "Я Бы Умер",
+      "start": 927,
+      "end": 1119,
+      "duration": 192000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000080",
+    "title": "Техно шоу",
+    "artists": "FACE",
+    "durationMs": 192098,
+    "album": "REVENGE",
+    "releaseDate": "2017-01-13T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/fyyo1tsgzsvv",
+      "soundcloudId": "825774127",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R1882942"
+    },
+    "duplicateSourceIds": [
+      "302531954",
+      "825774127"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "fNtdrq_YCx4",
+      "title": "Техно Шоу",
+      "start": 1119,
+      "end": 1312,
+      "duration": 193000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000298154712",
+    "title": "Иди Нахуй",
+    "artists": "FACE",
+    "durationMs": 175066,
+    "album": "",
+    "releaseDate": null,
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/face-x-lizer-idi-nakhuy-prod-by-vincenineseven",
+      "soundcloudId": "296154712",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": null
+    },
+    "duplicateSourceIds": [
+      "296154712"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "9nMQs1vCu_s",
+      "title": "FACE x LIZER - ИДИ НАХУЙ",
+      "start": 0,
+      "end": 175,
+      "duration": 175000,
+      "channel": "FACE HATE'S YOU",
+      "channelId": "UCGi5a47gS26LBjmu8o_YhuQ"
+    }
+  },
+  {
+    "id": "600001409135718",
+    "title": "Я ебанутый",
+    "artists": "FACE",
+    "durationMs": 180137,
+    "album": "Я ебанутый",
+    "releaseDate": "2016-11-14T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/ya-ebanutyj",
+      "soundcloudId": "1407135718",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R1883016"
+    },
+    "duplicateSourceIds": [
+      "293004297",
+      "1407135718"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "ISUhVP_Mgy4",
+      "title": "FACE Я ЕБАНУТЫЙ",
+      "start": 0,
+      "end": 181,
+      "duration": 181000,
+      "channel": "walfgg",
+      "channelId": "UCglP_2L_GfbJFE5PCnpeS6g"
+    }
+  },
+  {
+    "id": "600000827773083",
+    "title": "Мне похуй",
+    "artists": "FACE",
+    "durationMs": 160031,
+    "album": "Мне похуй",
+    "releaseDate": "2016-10-26T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/7lmcvcmltbit",
+      "soundcloudId": "825773083",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R1883001"
+    },
+    "duplicateSourceIds": [
+      "290042074",
+      "825773083"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "qxNYQrh4OSg",
+      "title": "FACE - Мне Похуй (Dir. by @_ColeBennett_)",
+      "start": 0,
+      "end": 170,
+      "duration": 170000,
+      "channel": "FACE",
+      "channelId": "UCvUup_JPua51Tw21fPEtFWw"
+    }
+  },
+  {
+    "id": "600000287421043",
+    "title": "Барби",
+    "artists": "FACE",
+    "durationMs": 165088,
+    "album": "",
+    "releaseDate": null,
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/face-barbi-prod-by-hellasketchy",
+      "soundcloudId": "285421043",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": null
+    },
+    "duplicateSourceIds": [
+      "285421043"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "-bWxDmKwTjs",
+      "title": "Барби",
+      "start": 0,
+      "end": 164,
+      "duration": 164000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000287420981",
+    "title": "Бляяя Фэйс Вот Ты Флексишь",
+    "artists": "FACE",
+    "durationMs": 119556,
+    "album": "",
+    "releaseDate": null,
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/face-blyayaya-feys-vot-ty-fleksish-prod-by-hellasketchy",
+      "soundcloudId": "285420981",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": null
+    },
+    "duplicateSourceIds": [
+      "285420981"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "-bWxDmKwTjs",
+      "title": "Бляяя Фэйс Вот Ты Флексишь",
+      "start": 164,
+      "end": 284,
+      "duration": 120000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000287420585",
+    "title": "Влево Вправо",
+    "artists": "FACE",
+    "durationMs": 135099,
+    "album": "",
+    "releaseDate": null,
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/face-vlevo-vpravo-prod-by-hellasketchy",
+      "soundcloudId": "285420585",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": null
+    },
+    "duplicateSourceIds": [
+      "285420585"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "-bWxDmKwTjs",
+      "title": "Влево Вправо",
+      "start": 284,
+      "end": 419,
+      "duration": 135000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000287420510",
+    "title": "Pokemon Go",
+    "artists": "FACE",
+    "durationMs": 127158,
+    "album": "",
+    "releaseDate": null,
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/face-pokemon-go-prod-by-hellasketchy",
+      "soundcloudId": "285420510",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": null
+    },
+    "duplicateSourceIds": [
+      "285420510"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "-bWxDmKwTjs",
+      "title": "Pokemon Go",
+      "start": 419,
+      "end": 547,
+      "duration": 128000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600001421802588",
+    "title": "Megan Fox",
+    "artists": "FACE",
+    "durationMs": 208689,
+    "album": "Megan Fox",
+    "releaseDate": "2016-03-11T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/megan-fox",
+      "soundcloudId": "1419802588",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR96X1869151"
+    },
+    "duplicateSourceIds": [
+      "285420208",
+      "1419802588"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "_vKONVNp1Oc",
+      "title": "FACE x ENIQUE - Megan Fox",
+      "start": 0,
+      "end": 209,
+      "duration": 209000,
+      "channel": "chelsea",
+      "channelId": "UCkDtj44YBjXQEfYku1z2wOg"
+    }
+  },
+  {
+    "id": "600000001000085",
+    "title": "Forever Young",
+    "artists": "FACE",
+    "durationMs": 191968,
+    "album": "",
+    "releaseDate": null,
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/face-forever-young-prod-by-k-swisha",
+      "soundcloudId": "285420031",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": null
+    },
+    "duplicateSourceIds": [
+      "285420031"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "tO0XsRI5v8k",
+      "title": "Forever Young",
+      "start": 740,
+      "end": 931,
+      "duration": 191000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000083",
+    "title": "Ian Connor",
+    "artists": "FACE",
+    "durationMs": 208242,
+    "album": "",
+    "releaseDate": null,
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/face-ian-connor-prod-by-polo-prince",
+      "soundcloudId": "285419869",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": null
+    },
+    "duplicateSourceIds": [
+      "285419869"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "tO0XsRI5v8k",
+      "title": "Ian Connor",
+      "start": 354,
+      "end": 562,
+      "duration": 208000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000082",
+    "title": "Yeezy Boost",
+    "artists": "FACE",
+    "durationMs": 209417,
+    "album": "",
+    "releaseDate": null,
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/face-yeezy-boost-prod-by-kid-glo",
+      "soundcloudId": "285419663",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": null
+    },
+    "duplicateSourceIds": [
+      "285419663"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "tO0XsRI5v8k",
+      "title": "Yeezy Boost",
+      "start": 144,
+      "end": 354,
+      "duration": 210000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000287419308",
+    "title": "Кот",
+    "artists": "FACE",
+    "durationMs": 199700,
+    "album": "",
+    "releaseDate": null,
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/face-kot-prod-by-mexikodro",
+      "soundcloudId": "285419308",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": null
+    },
+    "duplicateSourceIds": [
+      "285419308"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "CmCpNOz8uR8",
+      "title": "FACE - Кот",
+      "start": 0,
+      "end": 200,
+      "duration": 200000,
+      "channel": "souNd generati0n",
+      "channelId": "UC3OnI_Ly77FIdTVRt94z_1Q"
+    }
+  },
+  {
+    "id": "600000001000087",
+    "title": "Гоша рубчинский",
+    "artists": "FACE",
+    "durationMs": 168095,
+    "album": "ПРОКЛЯТАЯ ПЕЧАТЬ",
+    "releaseDate": "2015-10-30T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/eiqie5folifc",
+      "soundcloudId": "825773458",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R1882987"
+    },
+    "duplicateSourceIds": [
+      "285419025",
+      "825773458"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "rsiIKFRAhfs",
+      "title": "Гоша Рубчинский",
+      "start": 155,
+      "end": 330,
+      "duration": 175000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600002331570022",
+    "title": "Blazer",
+    "artists": "FACE",
+    "durationMs": 122753,
+    "album": "Blazer",
+    "releaseDate": "2016-02-11T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/blazer",
+      "soundcloudId": "2329570022",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "QZTPX2679720"
+    },
+    "duplicateSourceIds": [
+      "2329570022"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "TBV2BR0o5bM",
+      "title": "FACE - Blazer (Instrumental)",
+      "start": 0,
+      "end": 129,
+      "duration": 129000,
+      "channel": "FACE FAMILY",
+      "channelId": "UC_QEgFFcIO0QFA5QRnyNB-g"
+    }
+  },
+  {
+    "id": "600000001000089",
+    "title": "Проклятая печать",
+    "artists": "FACE",
+    "durationMs": 169218,
+    "album": "ПРОКЛЯТАЯ ПЕЧАТЬ",
+    "releaseDate": "2015-10-30T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/mhijl9m7o4md",
+      "soundcloudId": "825774061",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R1882991"
+    },
+    "duplicateSourceIds": [
+      "825774061"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "rsiIKFRAhfs",
+      "title": "Проклятая Печать",
+      "start": 466,
+      "end": 635,
+      "duration": 169000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000088",
+    "title": "Rock Star",
+    "artists": "FACE",
+    "durationMs": 142991,
+    "album": "ПРОКЛЯТАЯ ПЕЧАТЬ",
+    "releaseDate": "2015-10-30T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/rock-star",
+      "soundcloudId": "825774034",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R1882989"
+    },
+    "duplicateSourceIds": [
+      "825774034"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "rsiIKFRAhfs",
+      "title": "Rock Star",
+      "start": 330,
+      "end": 466,
+      "duration": 136000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000827773560",
+    "title": "Суицид",
+    "artists": "FACE",
+    "durationMs": 138602,
+    "album": "ПРОКЛЯТАЯ ПЕЧАТЬ",
+    "releaseDate": "2015-10-30T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/fwwcg5eg3o33",
+      "soundcloudId": "825773560",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R1882993"
+    },
+    "duplicateSourceIds": [
+      "825773560"
+    ],
+    "existing": false,
+    "video": {
+      "videoId": "rsiIKFRAhfs",
+      "title": "Суицид",
+      "start": 635,
+      "end": 774,
+      "duration": 139000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000086",
+    "title": "Шаринган",
+    "artists": "FACE",
+    "durationMs": 155425,
+    "album": "ПРОКЛЯТАЯ ПЕЧАТЬ",
+    "releaseDate": "2015-10-30T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/rpyltwdumhp2",
+      "soundcloudId": "825773209",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R1882986"
+    },
+    "duplicateSourceIds": [
+      "825773209"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "rsiIKFRAhfs",
+      "title": "Шаринган",
+      "start": 0,
+      "end": 155,
+      "duration": 155000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600000001000090",
+    "title": "Бездельник",
+    "artists": "FACE",
+    "durationMs": 189463,
+    "album": "ПРОКЛЯТАЯ ПЕЧАТЬ",
+    "releaseDate": "2015-10-30T00:00:00Z",
+    "reason": "artist-withdrawn",
+    "synthetic": true,
+    "source": {
+      "url": "https://soundcloud.com/facegucci/bonus-track",
+      "soundcloudId": "825772903",
+      "officialArtistId": "257920946",
+      "officialVerified": true,
+      "isrc": "FR59R1882994"
+    },
+    "duplicateSourceIds": [
+      "825772903"
+    ],
+    "existing": true,
+    "video": {
+      "videoId": "rsiIKFRAhfs",
+      "title": "Бездельник",
+      "start": 774,
+      "end": 964,
+      "duration": 190000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600101500154717",
+    "title": "Kanji",
+    "artists": "FACE",
+    "durationMs": 174106,
+    "synthetic": true,
+    "reason": "artist-withdrawn",
+    "source": {
+      "musicbrainz": "https://musicbrainz.org/recording/17a1b3ac-9d1a-4353-b63c-79fc9d336a30"
+    },
+    "existing": false,
+    "video": {
+      "videoId": "WoGqzZk7o2c",
+      "title": "FACE - Kanji",
+      "start": 0,
+      "end": 174,
+      "duration": 174000,
+      "channel": "chelsea",
+      "channelId": "UCkDtj44YBjXQEfYku1z2wOg"
+    }
+  },
+  {
+    "id": "600239204569234",
+    "title": "January",
+    "artists": "FACE",
+    "durationMs": 118439,
+    "synthetic": true,
+    "reason": "artist-withdrawn",
+    "source": {
+      "musicbrainz": "https://musicbrainz.org/recording/37b18649-d2c3-499d-9d37-30d7da817bbf"
+    },
+    "existing": false,
+    "video": {
+      "videoId": "_Zz4F0ghh54",
+      "title": "FACE - January",
+      "start": 0,
+      "end": 119,
+      "duration": 119000,
+      "channel": "JESUS '",
+      "channelId": "UClIlFZ9Ui8HXrmsr7y_8VaQ"
+    }
+  },
+  {
+    "id": "600290881616884",
+    "title": "MASK",
+    "artists": "FACE, HEARTSNOW",
+    "durationMs": 159000,
+    "synthetic": true,
+    "reason": "artist-withdrawn",
+    "source": {
+      "musicbrainz": "https://musicbrainz.org/recording/43b9b775-34b6-4901-9078-9fd6f1c2a0ae"
+    },
+    "existing": false,
+    "video": {
+      "videoId": "3aL8AMgQt3c",
+      "title": "FACE, HEARTSNOW - MASK (2015)",
+      "start": 0,
+      "end": 165,
+      "duration": 165000,
+      "channel": "dancemacabre music"
+    }
+  },
+  {
+    "id": "600352984872509",
+    "title": "MURDER",
+    "artists": "FACE, DJ Smokey",
+    "durationMs": 181420,
+    "synthetic": true,
+    "reason": "artist-withdrawn",
+    "source": {
+      "musicbrainz": "https://musicbrainz.org/recording/522f5bef-7d3d-4c9d-8836-f89a782cc31f"
+    },
+    "existing": false,
+    "video": {
+      "videoId": "BG-cT3BTSVw",
+      "title": "FACE - MURDER (feat. DJ SMOKEY)",
+      "start": 0,
+      "end": 182,
+      "duration": 182000,
+      "channel": "Petrauskas",
+      "channelId": "UCFD9cSPgyt8I6PnExFHwvWg"
+    }
+  },
+  {
+    "id": "600701566593014",
+    "title": "PAYBACK",
+    "artists": "FACE",
+    "durationMs": 97358,
+    "synthetic": true,
+    "reason": "artist-withdrawn",
+    "source": {
+      "musicbrainz": "https://musicbrainz.org/recording/a35872e1-3612-47c8-91e7-2dfa10d5ed56"
+    },
+    "existing": false,
+    "video": {
+      "videoId": "SE-vsuYabXk",
+      "title": "Face - Payback",
+      "start": 0,
+      "end": 98,
+      "duration": 98000,
+      "channel": "CloudGeneration",
+      "channelId": "UCHw3MMI8Svp5C6G_DvXEMuw"
+    }
+  },
+  {
+    "id": "600315547609191",
+    "title": "APRIL 8",
+    "artists": "FACE",
+    "durationMs": 92000,
+    "synthetic": true,
+    "reason": "artist-withdrawn",
+    "source": {
+      "musicbrainz": "https://musicbrainz.org/recording/4977eca1-a75f-4c10-b144-0c729da5123a"
+    },
+    "existing": false,
+    "video": {
+      "videoId": "EUpOlIuRJH8",
+      "title": "FACE - April 8 (Bass Boosted)",
+      "start": 0,
+      "end": 93,
+      "duration": 93000,
+      "channel": "ODI SAPPHIRE",
+      "channelId": "UCr3TMcld0NWbsAA9cwilXJg"
+    }
+  },
+  {
+    "id": "600792892854432",
+    "title": "MYSELF",
+    "artists": "FACE",
+    "durationMs": 120000,
+    "synthetic": true,
+    "reason": "artist-withdrawn",
+    "source": {
+      "musicbrainz": "https://musicbrainz.org/recording/b89beb09-e010-4e7c-838e-822da467ccfb"
+    },
+    "existing": false,
+    "video": {
+      "videoId": "UMbxWs7-QXg",
+      "title": "MYSELF",
+      "start": 215,
+      "end": 335,
+      "duration": 120000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    }
+  },
+  {
+    "id": "600643776753597",
+    "title": "KILL",
+    "artists": "FACE",
+    "durationMs": 109000,
+    "synthetic": true,
+    "reason": "artist-withdrawn",
+    "source": {
+      "musicbrainz": "https://musicbrainz.org/recording/95e3e7e8-fd3f-4f3c-a21e-1af8a1bb7ef0"
+    },
+    "existing": false,
+    "video": {
+      "videoId": "5JyhoplSaWI",
+      "title": "FACE: KIll",
+      "start": 0,
+      "end": 110,
+      "duration": 110000,
+      "channel": "Topoviy Kanal - Music",
+      "channelId": "UCgNBGW9VYfx42JdyGIPva5w"
+    }
+  },
+  {
+    "id": "600998948104163",
+    "title": "All Good",
+    "artists": "FACE",
+    "durationMs": 133000,
+    "synthetic": true,
+    "reason": "artist-withdrawn",
+    "source": {
+      "musicbrainz": "https://musicbrainz.org/recording/e895c4a1-236c-4098-97ad-fbe3b9c3cd9d"
+    },
+    "existing": false,
+    "video": {
+      "videoId": "VgvJCVYsxXE",
+      "title": "FACE - All Good (prod. by Loud Lord x Myrror)",
+      "start": 0,
+      "end": 134,
+      "duration": 134000,
+      "channel": "Petrauskas",
+      "channelId": "UCFD9cSPgyt8I6PnExFHwvWg"
+    }
+  },
+  {
+    "id": "600811104627275",
+    "title": "Skate",
+    "artists": "FACE",
+    "durationMs": 135000,
+    "synthetic": true,
+    "reason": "artist-withdrawn",
+    "source": {
+      "musicbrainz": "https://musicbrainz.org/recording/bcd96ca3-8bf9-4025-a178-9ee5a6926665"
+    },
+    "existing": false,
+    "video": {
+      "videoId": "mgzzW4TZIiw",
+      "title": "FACE - Skate (prod . MexikoDro)",
+      "start": 0,
+      "end": 135,
+      "duration": 135000,
+      "channel": "yz250",
+      "channelId": "UCrMM836AQhIICdfrN8kuKYA"
+    }
+  },
+  {
+    "id": "600351938139636",
+    "title": "веб-панк",
+    "artists": "FACE",
+    "durationMs": 159000,
+    "synthetic": true,
+    "reason": "artist-withdrawn",
+    "source": {
+      "musicbrainz": "https://musicbrainz.org/recording/51f0f80f-3457-435c-bd59-f37b49cdd3d8"
+    },
+    "existing": false,
+    "video": {
+      "videoId": "SCQ0qa74doU",
+      "title": "FACE - ВЕБ-ПАНК",
+      "start": 0,
+      "end": 159,
+      "duration": 159000,
+      "channel": "chelsea",
+      "channelId": "UCkDtj44YBjXQEfYku1z2wOg"
+    }
+  },
+  {
+    "id": "600802697921754",
+    "title": "Саб-зиро",
+    "artists": "FACE",
+    "durationMs": 151000,
+    "synthetic": true,
+    "reason": "artist-withdrawn",
+    "source": {
+      "musicbrainz": "https://musicbrainz.org/recording/bae4587e-1a46-46ae-8f35-0561dc85f1b0"
+    },
+    "existing": false,
+    "video": {
+      "videoId": "xFJ7fdCyipY",
+      "title": "FACE - Саб-Зиро (Freestyle) (prod. by Jahlil Beats)",
+      "start": 0,
+      "end": 152,
+      "duration": 152000,
+      "channel": "Petrauskas",
+      "channelId": "UCFD9cSPgyt8I6PnExFHwvWg"
+    }
+  },
+  {
+    "id": "600000001000081",
+    "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000081",
+    "title": "Instagram",
+    "artists": "FACE",
+    "durationMs": 144327,
+    "synthetic": true,
+    "reason": "artist-withdrawn",
+    "album": "VLONE",
+    "source": {
+      "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000081"
+    },
+    "video": {
+      "videoId": "tO0XsRI5v8k",
+      "title": "Instagram",
+      "start": 0,
+      "end": 144,
+      "duration": 144000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    },
+    "existing": true
+  },
+  {
+    "id": "600000001000084",
+    "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000084",
+    "title": "Motorola",
+    "artists": "FACE",
+    "durationMs": 177136,
+    "synthetic": true,
+    "reason": "artist-withdrawn",
+    "album": "VLONE",
+    "source": {
+      "url": "https://raw.githubusercontent.com/fcensor-data/FkCensorData_11/refs/heads/main/tracks/600000001000084"
+    },
+    "video": {
+      "videoId": "tO0XsRI5v8k",
+      "title": "Motorola",
+      "start": 562,
+      "end": 740,
+      "duration": 178000,
+      "channel": "FACE FAMILY",
+      "channelId": "UCJD9P8cOBikMVilXpVbTJOw"
+    },
+    "existing": true
+  }
+]

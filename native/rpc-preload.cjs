@@ -1,0 +1,1 @@
+require('electron').contextBridge.exposeInMainWorld('volnaRpcSettings',Object.freeze({get:()=>require('electron').ipcRenderer.invoke('volna:rpc-settings-get'),set:value=>require('electron').ipcRenderer.invoke('volna:rpc-settings-set',value)}));

@@ -1,0 +1,9 @@
+import{readFile,writeFile}from'node:fs/promises';
+const catalog=JSON.parse(await readFile('android/catalog/records.json','utf8'));
+const tracks=catalog.tracks.filter(t=>/^FACE(?:,|$)/i.test(t.artists||'')).sort((a,b)=>(a.album||'').localeCompare(b.album||'','ru')||a.title.localeCompare(b.title,'ru'));
+const report={checkedAt:new Date().toISOString(),artist:'FACE',yandexArtistId:'5330511',classification:'Каталог, недоступный по решению исполнителя; отдельная категория от РКН. Поздние релизы могли не публиковаться в Яндекс Музыке.',total:tracks.length,bundled:tracks.filter(t=>t.url.startsWith('asset:')).length,remote:tracks.filter(t=>t.url.startsWith('https:')).length,exhaustive:false,coverage:'Публичные записи проверенного профиля soundcloud.com/facegucci, дискография MusicBrainz и исходные базы FckCensor; повторные загрузки объединены. Не заявляется полный архив утечек и концертных версий.',notIncluded:[{title:'МНЕ ПОХУЙ (N95 REMIX)',reason:'Нашлась запись MusicBrainz, но первоисточник и подходящее аудио не подтверждены.'}],tracks};
+await writeFile('android/catalog/face-index.json',JSON.stringify(report,null,2)+'\n');
+const lines=['FACE — КАТАЛОГ ЗАПИСЕЙ',`Всего: ${report.total}; аудио в сборке: ${report.bundled}; внешняя база: ${report.remote}.`,report.classification,report.coverage,''];
+for(const t of tracks)lines.push(`${t.artists} — ${t.title}${t.album?' ['+t.album+']':''}`,`ID: ${t.id} · ${Math.round(t.durationMs/1000)} с · ${t.url.startsWith('asset:')?'встроено':'внешняя база'}`,'Источник аудио: '+(t.source?.url||t.url),'');
+lines.push('Не включено без подтверждения:',...report.notIncluded.map(t=>t.title+': '+t.reason));
+await writeFile('android/catalog/FACE-TRACKS.txt',lines.join('\n')+'\n');console.log(`FACE: ${report.total} recordings, ${report.bundled} bundled, ${report.remote} remote`);

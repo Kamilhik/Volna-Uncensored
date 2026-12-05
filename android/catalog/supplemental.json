@@ -1,0 +1,521 @@
+[
+  {
+    "id": "137292084",
+    "title": "Кооператив «Лебединое озеро»",
+    "artists": "Noize MC, Пётр Ильич Чайковский",
+    "durationMs": 190370,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/noize-cooperative.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=He1fA2oCuRs",
+      "sourceDurationMs": 190373,
+      "audioSha256": "fcc22e74851476700fe8ca11beab0918bf69cd870efe291e9e747e552b444bbf",
+      "performers": "Noize MC, Пётр Ильич Чайковский"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/137292084"
+  },
+  {
+    "id": "112870622",
+    "title": "Кооператив «Лебединое озеро»",
+    "artists": "Noize MC",
+    "durationMs": 188240,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/noize-cooperative-single.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=qU1XzMNnjvY",
+      "sourceDurationMs": 188248,
+      "audioSha256": "f83b472015c1250df884daa2e268ac1d6cde9b176c8f0798b0a78072f9e9ab36",
+      "performers": "Noize MC"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/112870622"
+  },
+  {
+    "id": "137292089",
+    "title": "Кооператив «Лебединое озеро»",
+    "artists": "Noize MC, Пётр Ильич Чайковский, ProtoCaryotes",
+    "durationMs": 242460,
+    "version": "Remix",
+    "synthetic": false,
+    "url": "asset:tracks/noize-cooperative-remix.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=TTJO--St8ok",
+      "sourceDurationMs": 242467,
+      "audioSha256": "b2ecc030268999aa1cb5c741fe5048851571f231006779b4f30934f068db7436",
+      "performers": "Noize MC, Пётр Ильич Чайковский, ProtoCaryotes"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/137292089"
+  },
+  {
+    "id": "137292077",
+    "title": "Страна Дождей",
+    "artists": "Noize MC",
+    "durationMs": 140170,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/noize-rain.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=PgYrf8C_C2U",
+      "sourceDurationMs": 140173,
+      "audioSha256": "2e776709689918ec698fbece9544ebe7a3c7852c2bab7d5136c94b5196748f96",
+      "performers": "Noize MC"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/137292077"
+  },
+  {
+    "id": "137292071",
+    "title": "Не все дома",
+    "artists": "Noize MC",
+    "durationMs": 266520,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/noize-nevsedoma.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=QTui6EHinCI",
+      "sourceDurationMs": 266520,
+      "audioSha256": "8cc39cbb835a8c7728c4d4875ccef2a638dfa637863b365352e455d4c57187e1",
+      "performers": "Noize MC"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/137292071"
+  },
+  {
+    "id": "137292073",
+    "title": "Криокамеры",
+    "artists": "Noize MC, Монеточка, Витя Исаев",
+    "durationMs": 216690,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/noize-cryocameras.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=-rLv1JOWD7U",
+      "sourceDurationMs": 216693,
+      "audioSha256": "379c54953c1602c838b287b242061210aaf463851437f08b117474719a25a5af",
+      "performers": "Noize MC, Монеточка, Витя Исаев"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/137292073"
+  },
+  {
+    "id": "129100862",
+    "title": "Чайлдфри",
+    "artists": "Noize MC, Монеточка",
+    "durationMs": 244690,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/noize-childfree.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=JHC26mvSiQI",
+      "sourceDurationMs": 243692,
+      "audioSha256": "c5b2673d2df961eb2eedb007e321f55739d6bdda5e2534073ceed7466c1870c1",
+      "performers": "Noize MC, Монеточка"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/129100862"
+  },
+  {
+    "id": "117074345",
+    "title": "Улицы не спят",
+    "artists": "Блинк, Baby Melo",
+    "durationMs": 158400,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-117074345.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=Dz55QGBN6HM",
+      "sourceDurationMs": 158400,
+      "audioSha256": "b75b7ac9ca4fc18f625427336e643213b24ff3c4cf0e08bf591eefc614dcc685",
+      "performers": "Блинк, Baby Melo"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/117074345"
+  },
+  {
+    "id": "17198365",
+    "title": "Сельский кайф",
+    "artists": "Сектор Газа",
+    "durationMs": 169840,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-17198365.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=sO6QO-b0kYA",
+      "sourceDurationMs": 169840,
+      "audioSha256": "3990e398623606594a0e4aa4ed52e2ee1422ca9930bd44f0a7440d5d53d732da",
+      "performers": "Сектор Газа"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/17198365"
+  },
+  {
+    "id": "133174887",
+    "title": "Вверх, Вниз, Влево, Вправо",
+    "artists": "Baby Melo",
+    "durationMs": 120220,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-133174887.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=c5EoZT4Xcbw",
+      "sourceDurationMs": 120227,
+      "audioSha256": "03e8dc3f20d6a95c9a4a1bfc5ec8b3c8308cd932ec7395edebdb1a3a6c3b99db",
+      "performers": "Baby Melo"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/133174887"
+  },
+  {
+    "id": "116424739",
+    "title": "Капитал (prod. by Spyrofoam)",
+    "artists": "Baby Melo",
+    "durationMs": 109680,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-116424739.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=FW8SjkanqHA",
+      "sourceDurationMs": 109681,
+      "audioSha256": "513f0fe3e9035d9b4d0566baf169f21062f2851556e32e836adc402ca0f3bbbe",
+      "performers": "Baby Melo"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/116424739"
+  },
+  {
+    "id": "126519794",
+    "title": "ПОКА Я ПЛАЧУ",
+    "artists": "Baby Melo",
+    "durationMs": 121260,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-126519794.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=dcBlmlgtCt8",
+      "sourceDurationMs": 121263,
+      "audioSha256": "685d37bad022ee0cf42a20c9ce48017baec5ae2e747908b8905a7dfffaa38757",
+      "performers": "Baby Melo"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/126519794"
+  },
+  {
+    "id": "134575617",
+    "title": "P Diddy",
+    "artists": "Baby Melo, Джон Гарик",
+    "durationMs": 187310,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-134575617.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=PtgzEsp4Sr4",
+      "sourceDurationMs": 187317,
+      "audioSha256": "8033c6be7264328cbe665ae3ee61cf63c44d9352ae4217e0ed0913ccb1f9a0f8",
+      "performers": "Baby Melo, Джон Гарик"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/134575617"
+  },
+  {
+    "id": "141078570",
+    "title": "Ко мне",
+    "artists": "Baby Melo, JojoHF",
+    "durationMs": 124870,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-141078570.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=Hmqvxh6CaMs",
+      "sourceDurationMs": 124878,
+      "audioSha256": "d8a171dae044b6ff2d55b561f8db59272d038f0c3d641feb134fde85afa57d34",
+      "performers": "Baby Melo, JojoHF"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/141078570"
+  },
+  {
+    "id": "117066113",
+    "title": "СКРЫТО ОТ ГЛАЗ",
+    "artists": "BANG OG, Baby Melo",
+    "durationMs": 134630,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-117066113.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=ypvUH2fQXHQ",
+      "sourceDurationMs": 134639,
+      "audioSha256": "453656a2a94f371f593a6db254525b98ce40ceef1f6251f686e945714ad3b861",
+      "performers": "BANG OG, Baby Melo"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/117066113"
+  },
+  {
+    "id": "42498645",
+    "title": "Кто как играет",
+    "artists": "GUF",
+    "durationMs": 198840,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-42498645.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=eZZRt3Hrm3s",
+      "sourceDurationMs": 198844,
+      "audioSha256": "0bb632ad633b53ac06dbeebcfe5e6430a4f95442c0372a655998f07a621da481",
+      "performers": "GUF"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/42498645"
+  },
+  {
+    "id": "42498659",
+    "title": "Новости",
+    "artists": "GUF",
+    "durationMs": 256230,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-42498659.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=a1wFT9h9_IE",
+      "sourceDurationMs": 256235,
+      "audioSha256": "af0fec8eaf9b60762609625c7018c5ab6481f6d3813d3b81d13e225a3363b5e1",
+      "performers": "GUF"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/42498659"
+  },
+  {
+    "id": "42498657",
+    "title": "Три нити",
+    "artists": "GUF",
+    "durationMs": 317410,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-42498657.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=GUiI4gIgeJI",
+      "sourceDurationMs": 317414,
+      "audioSha256": "76f319089146353b60ca6517544db31b8cc49b449d96abb382221c0388739093",
+      "performers": "GUF"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/42498657"
+  },
+  {
+    "id": "104895820",
+    "title": "Девчонки дают",
+    "artists": "METAN, Паша Техник",
+    "durationMs": 143350,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-104895820.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=UblbHvjAjCs",
+      "sourceDurationMs": 143058,
+      "audioSha256": "d3a287b089115266752c2f62aab8bcac1d8683f297e354b0150a2401f7bef364",
+      "performers": "METAN, Паша Техник"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/104895820"
+  },
+  {
+    "id": "127212434",
+    "title": "Первый",
+    "artists": "WormGanger, Молодой калуга, Baby Melo",
+    "durationMs": 175450,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-127212434.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=AmVkgXC8L4o",
+      "sourceDurationMs": 175453,
+      "audioSha256": "8098673b89cd269f250f4f7b287a881d54a7318e048e436fe85f8d99144b23b5",
+      "performers": "WormGanger, Молодой калуга, Baby Melo"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/127212434"
+  },
+  {
+    "id": "121991193",
+    "title": "West Georgia",
+    "artists": "Hood Rich Luka, Baby Melo",
+    "durationMs": 154790,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-121991193.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=38jcm6_JDkI",
+      "sourceDurationMs": 154790,
+      "audioSha256": "9d10a3f5b1531e4b7879713886f4848ecddc55d44887705c9008b81b3e31bf42",
+      "segment": {
+        "startSeconds": 1533,
+        "endSeconds": 1687.79
+      },
+      "performers": "Hood Rich Luka, Baby Melo"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/121991193"
+  },
+  {
+    "id": "34552891",
+    "title": "Ружьё",
+    "artists": "Порнофильмы",
+    "durationMs": 195830,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-34552891.mp3",
+    "source": {
+      "url": "https://musify.club/track/pornofilmi-ruzhe-4601355",
+      "publisher": "Musify (сторонний архив)",
+      "sourceDurationMs": 195701,
+      "audioSha256": "010bf862ba245043967ee9365ea60a953145298e097badbbb815a051d210afe6",
+      "performers": "Порнофильмы"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/34552891"
+  },
+  {
+    "id": "18307364",
+    "title": "Повесица",
+    "artists": "Земфира",
+    "durationMs": 228360,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-18307364.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=e8DZAj6b8Z8",
+      "sourceDurationMs": 228360,
+      "audioSha256": "902d358a9160662ff238cefa6a546dcb7f7f28353122f5b9ec6270c3ae66a48d",
+      "performers": "Земфира",
+      "publisher": "Zemfira",
+      "publicationType": "platform-music-publication"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/18307364"
+  },
+  {
+    "id": "118841438",
+    "title": "СХИК2",
+    "artists": "Кишлак",
+    "durationMs": 84050,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-118841438.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=bOedSQkQ4a0",
+      "sourceDurationMs": 84196,
+      "audioSha256": "e72edeed12a7843201c40c9e656cde4204b79d6ff0303d1039f08caa671b9ca0",
+      "performers": "Кишлак",
+      "publisher": "Кишлак - тема",
+      "publicationType": "public-upload"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/118841438"
+  },
+  {
+    "id": "155659048",
+    "title": "Ты моя...",
+    "artists": "DJ NARODNII",
+    "durationMs": 132000,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-155659048.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=COX6kiuRvFc",
+      "sourceDurationMs": 132000,
+      "audioSha256": "5bfe9b93d9ef4b40f538868b3b251ae9f1838d55086da71d211769928c4e1f8a",
+      "performers": "DJ NARODNII",
+      "publisher": "DJ NARODNII - Topic",
+      "publicationType": "platform-music-publication"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/155659048"
+  },
+  {
+    "id": "156444404",
+    "title": "ТЫ МОЯ МРАЗОТА",
+    "artists": "DJ NARODNII, DJ LINUSIK",
+    "durationMs": 128630,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-156444404.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=n1uDvyWNY58",
+      "sourceDurationMs": 128630,
+      "audioSha256": "1380828e440969d32483abeb232cabb9c0b684f00442a3cb6ae9fc07bad0feaf",
+      "performers": "DJ NARODNII, DJ LINUSIK",
+      "publisher": "DJ NARODNII - Topic",
+      "publicationType": "platform-music-publication"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/156444404"
+  },
+  {
+    "id": "156444410",
+    "title": "ТЫ МОЯ СКОТИНА (Slowed & Reverb)",
+    "artists": "DJ NARODNII, DJ LINUSIK",
+    "durationMs": 144390,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-156444410.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=zOKTb6XZSXo",
+      "sourceDurationMs": 144393,
+      "audioSha256": "a6d0b509c950bc6e4420938dae6d2a6ba7644d80e9aa850fe2d5b6ee01ba2f1f",
+      "performers": "DJ NARODNII, DJ LINUSIK",
+      "publisher": "DJ NARODNII - Topic",
+      "publicationType": "platform-music-publication"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/156444410"
+  },
+  {
+    "id": "156444413",
+    "title": "ТЫ МОЯ ШАЛАВА (Bass Boost)",
+    "artists": "DJ NARODNII, DJ LINUSIK",
+    "durationMs": 128570,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-156444413.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=bpKXTqdfPFc",
+      "sourceDurationMs": 128576,
+      "audioSha256": "d699da43fff8e399666ad6a9e8c24a13e7a6c93be83f8158bc44315eb39c2219",
+      "performers": "DJ NARODNII, DJ LINUSIK",
+      "publisher": "DJ NARODNII - Topic",
+      "publicationType": "platform-music-publication"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/156444413"
+  },
+  {
+    "id": "156444416",
+    "title": "ТЫ МОЯ БЛЯДИНА (Bass Turbo)",
+    "artists": "DJ NARODNII, DJ LINUSIK",
+    "durationMs": 108670,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-156444416.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=S8ErWGVpCBg",
+      "sourceDurationMs": 108671,
+      "audioSha256": "4e5e26ad8649d1f83a6d56a54b6c8f66720b487d8472a415711b09e85b207a75",
+      "performers": "DJ NARODNII, DJ LINUSIK",
+      "publisher": "DJ NARODNII - Topic",
+      "publicationType": "platform-music-publication"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/156444416"
+  },
+  {
+    "id": "53590451",
+    "title": "Дую, нюхаю и пью",
+    "artists": "YUNG TRAPPA",
+    "durationMs": 182290,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-53590451.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=c478_bVOGko",
+      "sourceDurationMs": 182297,
+      "audioSha256": "30611d25c785dc17a53b20de1edf13c50d682ba3a80f3bf94aaaba91e1ee21fa",
+      "performers": "YUNG TRAPPA",
+      "publisher": "YUNG TRAPPA",
+      "publicationType": "platform-music-publication"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/53590451"
+  },
+  {
+    "id": "50946664",
+    "title": "Сироп",
+    "artists": "WormGanger",
+    "durationMs": 155140,
+    "version": "",
+    "synthetic": false,
+    "url": "asset:tracks/rkn-50946664.mp3",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=oElX5Eds78g",
+      "publisher": "Sky Bomber",
+      "publicationType": "public-upload",
+      "performers": "WormGanger",
+      "sourceDurationMs": 155481,
+      "audioSha256": "d7f4a5ebdd8d8847ec824891508850e40019e25ed8a47087aa9d9e54a1117a0f"
+    },
+    "availabilityEvidence": "https://api.music.yandex.net/tracks/50946664"
+  }
+]
