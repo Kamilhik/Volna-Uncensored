@@ -1,14 +1,14 @@
 {
   "product": "Volna Uncensored",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "compatibleBaseVersions": [
     "5.130.1"
   ],
-  "url": "https://github.com/Kamilhik/Volna-Uncensored/releases/tag/v0.2.2",
+  "url": "https://github.com/Kamilhik/Volna-Uncensored/releases/tag/v0.2.3",
   "android": {
     "versionCode": 24026582,
-    "bytes": 51653273,
-    "sha256": "2082aabd49ac7305b3d220ca2c01c5dedc866ebe100f8ebaea8e8d341f4f3fc3",
-    "url": "https://github.com/Kamilhik/Volna-Uncensored/releases/download/v0.2.2/Volna-Uncensored-24026582.apk"
+    "bytes": 51669657,
+    "sha256": "813f7d1ae3d1e57698fbe9322672f22d517f5b8e3364c3e51525381aec43855e",
+    "url": "https://github.com/Kamilhik/Volna-Uncensored/releases/download/v0.2.3/Volna-Uncensored-24026582.apk"
   }
 }

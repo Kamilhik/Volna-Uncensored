@@ -4,7 +4,7 @@
 
 ## Скачать
 
-Готовые файлы находятся в [Releases](https://github.com/Kamilhik/Volna-Uncensored/releases): установщик Windows x64 и APK Android. Версия 0.2.2 помечена как бета-версия и публикуется обычным GitHub-релизом, чтобы быть видимой в разделе Releases.
+Установщик Windows x64 и APK Android доступны в [Releases](https://github.com/Kamilhik/Volna-Uncensored/releases). Бета-версии помечены в названии выпуска.
 
 Windows устанавливается отдельно в пользовательскую папку, создаёт ярлык Volna Uncensored и собственную запись удаления. Профиль хранится в `%APPDATA%/VolnaUncensored`; удаление программы сохраняет профиль.
 

@@ -65,10 +65,47 @@ for (const relative of ['smali_classes3/d8n.smali', 'smali_classes5/vtn.smali'])
  const source = await baseline(file);
  const call = '    invoke-static {v1, v2}, Lrq6;->x(Lccp;Ljava/util/Collection;)Lkzb;';
  if (source.split(call).length !== 3) throw Error('Playlist screen track mapper changed');
- const patched = source.replaceAll(call, `    invoke-static {v1, v2}, Lorg/pulse/fckcensor/NativeFavorites;->visibleTracks(Ljava/lang/Object;Ljava/util/Collection;)Ljava/util/Collection;
+ let patched = source.replaceAll(call, `    invoke-static {v1, v2}, Lorg/pulse/fckcensor/NativeFavorites;->visibleTracks(Ljava/lang/Object;Ljava/util/Collection;)Ljava/util/Collection;
     move-result-object v2
 ${call}`);
+ const cached = '    invoke-virtual {v1}, Llb5;->a()Ljava/util/ArrayList;';
+ patched = exact(patched, cached, `    invoke-static {v1}, Lorg/pulse/fckcensor/NativeFavorites;->observeCachedTracks(Ljava/lang/Object;)V
+${cached}`);
  await writeFile(path.join(decoded, 'smali_classes8/nhp.smali'), patched);
+ try { await unlink(path.join(decoded, file)); } catch (error) {
+   if (error.code !== 'ENOENT') throw error;
+ }
+}
+// Apply ordering before the collection's small preview is truncated. The
+// query reads extra rows so old native cache copies of FACE cannot fill it.
+{
+ const file = 'smali_classes5/jp.smali';
+ const source = await baseline(file);
+ const limit = '    check-cast v18, Ljava/lang/Integer;';
+ const original = source.match(/    :pswitch_e\r?\n    instance-of v3, v2, Lxz5;[\s\S]*?    :goto_3b/)?.[0];
+ const emit = original?.match(/    :goto_38\r?\n    check-cast v0, Ljava\/util\/List;/)?.[0];
+ if (!original || !emit) throw Error('Collection favorites flow changed');
+ let patched = exact(original, limit, `${limit}
+    invoke-static/range {v18 .. v18}, Lorg/pulse/fckcensor/NativeFavorites;->previewReadLimit(Ljava/lang/Integer;)Ljava/lang/Integer;
+    move-result-object v18`);
+ patched = exact(patched, emit, `${emit}
+    move-object/from16 v5, v11
+    check-cast v5, Ljava/lang/String;
+    move-object/from16 v6, v14
+    check-cast v6, Ljava/lang/Integer;
+    invoke-static {v5, v0, v6}, Lorg/pulse/fckcensor/NativeFavorites;->previewTracks(Ljava/lang/String;Ljava/util/List;Ljava/lang/Integer;)Ljava/util/List;
+    move-result-object v0`);
+ await writeFile(path.join(decoded, file), exact(source, original, patched));
+}
+{
+ const file = 'smali_classes6/ki.smali';
+ const source = await baseline(file);
+ const mapper = /    invoke-static \{v1\}, Lq5n;->W\(Ldtx;\)Lzlx;\r?\n(?:\r?\n|    \.line \d+\r?\n)*    move-result-object v1/g;
+ if ([...source.matchAll(mapper)].length !== 2) throw Error('Collection cache mapper changed');
+ const patched = source.replace(mapper, match => match.replace(/move-result-object v1$/, `move-result-object v5
+    invoke-static {v1, v5}, Lorg/pulse/fckcensor/NativeFavorites;->setPreviewLikeDate(Ljava/lang/Object;Ljava/lang/Object;)V
+    move-object v1, v5`));
+ await writeFile(path.join(decoded, 'smali_classes8/ki.smali'), patched);
  try { await unlink(path.join(decoded, file)); } catch (error) {
    if (error.code !== 'ENOENT') throw error;
  }

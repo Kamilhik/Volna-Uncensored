@@ -106,13 +106,9 @@ public final class NativeFavorites {
         local.sort((a, b) -> Long.compare(dates.optLong(b), dates.optLong(a)));
 
         Map<String, Long> known = ordinaryTimes.computeIfAbsent(uid, key -> new HashMap<>());
-        long estimatedTime = System.currentTimeMillis() - 1;
-        if (known.isEmpty()) {
-            for (String id : local) {
-                long likedAt = dates.optLong(id);
-                if (likedAt > 0) estimatedTime = Math.min(estimatedTime, likedAt - 1);
-            }
-        }
+        // The native list is already ordered. Missing dates do not justify
+        // moving every local favorite ahead of the current official list.
+        long estimatedTime = System.currentTimeMillis();
         List<Object> result = new ArrayList<>();
         int next = 0;
         if (original != null) {
@@ -155,14 +151,92 @@ public final class NativeFavorites {
         }
     }
     private static List<?> modelsForOwner(String uid, Collection<?> original) throws Exception {
-        return ordered(uid, original, (id, likedAt) -> NativeMetadata.model(id));
+        return ordered(uid, original, (id, likedAt) -> {
+            Object model = NativeMetadata.model(id);
+            if (model != null) model.getClass().getField("v0").set(model, new Date(likedAt));
+            return model;
+        });
+    }
+
+    public static Integer previewReadLimit(Integer limit) {
+        if (limit == null || limit <= 0 || limit > 50) return limit;
+        return limit + Catalog.faceCount();
+    }
+
+    public static synchronized List<?> previewTracks(String uid, List<?> original, Integer limit) {
+        if (original == null || uid == null || !uid.matches("[0-9]{1,24}")) return original;
+        try {
+            Map<String, Long> known = ordinaryTimes.computeIfAbsent(uid, key -> new HashMap<>());
+            for (Object item : original) {
+                if (item == null || !"zlx".equals(item.getClass().getName())) continue;
+                Object value = field(item, "v0");
+                if (!(value instanceof Date) || ((Date) value).getTime() <= 0) continue;
+                String id = itemId(item);
+                if (!own(id)) known.put(id, ((Date) value).getTime());
+            }
+            List<?> merged = modelsForOwner(uid, original);
+            List<?> visible = limit == null || limit < 0 || merged.size() <= limit
+                    ? merged : new ArrayList<>(merged.subList(0, limit));
+            logOrder("FAVORITES_PREVIEW", uid, visible);
+            return visible;
+        } catch (Exception error) {
+            Log.e(Catalog.TAG, "Cannot order favorites preview", error);
+            return limit == null || limit < 0 || original.size() <= limit ? original : original.subList(0, limit);
+        }
+    }
+
+    public static void setPreviewLikeDate(Object row, Object model) {
+        try {
+            // dtx.i is the track cache timestamp. dtx.j is liked_timestamp.
+            String likedAt = (String) field(row, "j");
+            Date date = new Date(0);
+            if (likedAt != null && !likedAt.isEmpty()) {
+                Object parser = Class.forName("jp8").getField("a").get(null);
+                Object parsed = parser.getClass().getMethod("b", String.class).invoke(parser, likedAt);
+                if (parsed instanceof Date) date = (Date) parsed;
+            }
+            model.getClass().getField("v0").set(model, date);
+        } catch (Exception error) {
+            Log.e(Catalog.TAG, "Cannot read collection like date", error);
+        }
+    }
+
+    public static synchronized void observeCachedTracks(Object cached) {
+        try {
+            String uid = owner(field(cached, "a"));
+            if (uid == null) return;
+            Map<String, Long> known = ordinaryTimes.computeIfAbsent(uid, key -> new HashMap<>());
+            for (Object row : (List<?>) field(cached, "b")) {
+                Object item = field(row, "b");
+                Object date = field(row, "c");
+                if (item != null && date instanceof Date && ((Date) date).getTime() > 0) {
+                    String id = itemId(item);
+                    if (!own(id)) known.put(id, ((Date) date).getTime());
+                }
+            }
+        } catch (Exception error) {
+            Log.e(Catalog.TAG, "Cannot read cached like dates", error);
+        }
+    }
+
+    private static void logOrder(String tag, String uid, Collection<?> tracks) throws Exception {
+        int first = -1;
+        int index = 0;
+        for (Object item : tracks) {
+            if (item != null && own(itemId(item))) {
+                first = index;
+                break;
+            }
+            index++;
+        }
+        Log.i(Catalog.TAG, tag + " saved=" + load(uid).size() + " firstLocal=" + first + " total=" + tracks.size());
     }
     public static synchronized Collection<?> visibleTracks(Object playlist, Collection<?> original) {
         try {
             String uid = owner(playlist);
             if (uid == null) return original;
             Collection<?> merged = modelsForOwner(uid, original);
-            Log.i(Catalog.TAG, "FAVORITES_SCREEN input=" + original.size() + " output=" + merged.size());
+            logOrder("FAVORITES_SCREEN", uid, merged);
             return merged;
         } catch (Exception error) {
             Log.e(Catalog.TAG, "Cannot restore visible favorites", error);
@@ -228,6 +302,18 @@ public final class NativeFavorites {
             if (!"43".equals(itemId(chronological.get(0))) || !id.equals(itemId(chronological.get(1)))
                     || !"42".equals(itemId(chronological.get(2)))) {
                 throw new IllegalStateException("FACE favorite did not appear between newer and older official likes");
+            }
+            List<?> preview = previewTracks(uid, chronological, 2);
+            if (preview.size() != 2 || !"43".equals(itemId(preview.get(0))) || !id.equals(itemId(preview.get(1)))
+                    || previewReadLimit(4) <= 4) {
+                throw new IllegalStateException("Collection preview did not use the same favorite order");
+            }
+            JSONObject legacyDates = localTimes(uid);
+            legacyDates.remove(id);
+            save(uid, load(uid), legacyDates);
+            List<?> legacy = previewTracks(uid, chronological, 2);
+            if (legacy.size() != 2 || !"43".equals(itemId(legacy.get(0))) || !"42".equals(itemId(legacy.get(1)))) {
+                throw new IllegalStateException("Undated favorite still occupies the collection preview");
             }
             if(membership(uid,first,true).size()!=2||membership(uid,first,false).size()!=1)throw new IllegalStateException("Local likes duplicated or disliked");
             Object removeRequest=NativeApi.parse(new JSONObject().put("tracks",new JSONArray().put(new JSONObject().put("trackId",id))),requestType);
