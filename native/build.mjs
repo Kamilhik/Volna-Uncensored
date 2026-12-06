@@ -18,7 +18,7 @@ const replacements=new Map(),add=(name,bytes)=>replacements.set(name,Buffer.isBu
 pkg.main='./volna-entry.cjs';pkg.name='VolnaUncensored';pkg.volna={version,engine:'volna-native',baseVersion:pkg.version,dataRepository:'Kamilhik/Volna-Uncensored-Data',profile:'VolnaUncensored'};
 add('volna-entry.cjs',await readFile(path.join(root,'native/entry.cjs')));
 add('volna/main.cjs',await readFile(path.join(root,'native/main.cjs')));
-for(const name of ['discord.cjs','rpc-preload.cjs','rpc-settings.html','rpc-settings.js','theme.cjs'])add('volna/'+name,await readFile(path.join(root,'native',name)));
+for(const name of ['discord.cjs','cover.cjs','rpc-preload.cjs','rpc-settings.html','rpc-settings.js','theme.cjs'])add('volna/'+name,await readFile(path.join(root,'native',name)));
 add('volna/updater.cjs',(await readFile(path.join(root,'native/updater.cjs'),'utf8')).replace("VERSION='0.1.0'",`VERSION='${version}'`));
 add('volna/catalogue.json',await readFile(path.join(root,'../Volna-Uncensored-Data/list_v2.json')));
 add('index.js',patchMain(asar.extractFile(archive,'index.js').toString()));
@@ -34,11 +34,11 @@ for(const name of names){
  }
  if(/^app\/_next\/static\/chunks\/.*\.js$/.test(normalized)){
   const text=asar.extractFile(archive,name.slice(1)).toString();
-  if(!['getTracksMeta','getArtistTracks','getAlbumWithRichTracks','getInstantMixedSearch','getSpecialHeader','getMediaSourceBatch','getPlaylist','setTracks','collection/sync'].some(word=>text.includes(word)))continue;
+  if(!['getTracksMeta','getArtistTracks','getAlbumWithRichTracks','getInstantMixedSearch','getSpecialHeader','getMediaSourceBatch','getPlaylist','setTracks','collection/sync','new MediaMetadata'].some(word=>text.includes(word)))continue;
   const result=patchRenderer(text);if(result.hooks.length){add(normalized,result.code);hooks.push({file:normalized,methods:result.hooks});}
  }
 }
-for(const kind of ['tracks','albums','artists','search','landing','player','library','collection'])if(!hooks.some(row=>row.methods.some(method=>method.kind===kind)))throw Error('Missing native integration: '+kind);
+for(const kind of ['tracks','albums','artists','search','landing','player','library','collection','media-artwork'])if(!hooks.some(row=>row.methods.some(method=>method.kind===kind)))throw Error('Missing native integration: '+kind);
 pkg.volna.revision=sha(Buffer.concat([...replacements.values()]));add('package.json',JSON.stringify(pkg));
 let offset=stock.length-dataStart;
 for(const[name,bytes]of replacements){let node=header;for(const part of name.split('/')){node.files??={};node.files[part]??={};node=node.files[part];}for(const key of Object.keys(node))delete node[key];const blocks=[];for(let i=0;i<bytes.length;i+=4194304)blocks.push(sha(bytes.subarray(i,i+4194304)));if(!blocks.length)blocks.push(sha(Buffer.alloc(0)));Object.assign(node,{size:bytes.length,offset:String(offset),integrity:{algorithm:'SHA256',hash:sha(bytes),blockSize:4194304,blocks}});offset+=bytes.length;}

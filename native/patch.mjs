@@ -39,6 +39,15 @@ export function patchRenderer(source){
   const entries=node.body.filter(item=>item.type==='ClassMethod'),names=entries.map(item=>item.key.name||item.key.value);
   const kind=names.includes('getTracksMeta')?'tracks':names.includes('getAlbumWithRichTracks')?'albums':names.includes('getArtistTracks')?'artists':names.includes('getInstantMixedSearch')?'search':names.includes('getLikedAlbums')?'users':names.includes('getPlaylist')&&names.includes('getSimilarEntities')?'playlist':names.includes('sync')&&names.includes('getWaves')?'collection':names.includes('getBlock')&&(names.includes('getSpecialHeader')||names.includes('getCollectionDownloadedTracks'))?'landing':null;
   const player=names.includes('createMediaSource')&&names.includes('getMediaSourceBatch')&&names.includes('getFileInfoFromResource');
+  if(names.includes('prepareMetadata')&&names.includes('updateMediaSessionPlaybackState')){
+   const entry=entries.find(item=>item.key.name==='updateMetadata');
+   const entity=entry?.params[0];
+   const expressions=entry?.body.body.find(item=>item.type==='ReturnStatement')?.argument?.expressions;
+   const assigned=expressions?.findIndex(item=>item.type==='AssignmentExpression'&&item.right?.callee?.name==='MediaMetadata');
+   const next=assigned>=0?expressions[assigned+1]:null;
+   if(entity?.type!=='Identifier'||!next)throw Error('Native media metadata layout changed');
+   edits.push({start:next.start,end:next.start,text:`window.__VOLNA__?.rememberRpcCover(window.navigator.mediaSession.metadata,${entity.name}),`,kind:'media-artwork',method:'updateMetadata'});
+  }
   for(const entry of entries){
    const name=entry.key.name||entry.key.value;
    if(!(kind&&methods[kind].has(name))&&!(player&&['getFileInfo','getMediaSourceBatch'].includes(name)))continue;

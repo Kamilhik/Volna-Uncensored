@@ -1,6 +1,6 @@
 import {createCatalogue,identifier} from './catalogue.mjs';
 import {createLocalFavorites} from './favorites.mjs';
-import './rpc-renderer.mjs';
+import {rememberRpcCover} from './rpc-renderer.mjs';
 const ready=window.volnaNative.catalogue().then(createCatalogue);
 let localFavorites;
 const favorites=ready.then(c=>(localFavorites=createLocalFavorites(window.localStorage,c)));
@@ -63,5 +63,5 @@ async function resource(kind,method,args,original,receiver,ok){
 }
 async function fileInfo(_player,args,original){const c=await ready,id=identifier(args[0]?.entity?.data?.meta?.id),url=c.urls.get(id);return url?{downloadInfo:{trackId:id,urls:[url],volnaReplacement:true}}:original(...args);}
 async function batch(player,args,original){const c=await ready,request=args[0],items=request?.entities;if(!Array.isArray(items))return original(...args);const isLocal=entity=>c.urls.has(identifier(entity?.data?.meta?.id)),own=items.filter(isLocal);if(!own.length)return original(...args);const result=new Map();for(const entity of own){const source=await player.getMediaSource({entity});result.set(identifier(entity.data.meta.id),source.data);}const remaining=items.filter(entity=>!isLocal(entity));if(remaining.length)for(const value of await original({...request,entities:remaining},...args.slice(1)))result.set(identifier(value.trackId),value);return items.flatMap(entity=>{const value=result.get(identifier(entity.data.meta.id));return value?[value]:[];});}
-Object.defineProperty(window,'__VOLNA__',{value:Object.freeze({resource,fileInfo,batch,ready,syncLikesMap:(map,uid,likedValue)=>{localFavorites?.syncMap(uid,map,likedValue);console.info(`[Volna Native] favorites state saved=${localFavorites?.read(uid).length??0} tracks=${map?.size??0}`);}}),writable:false});
+Object.defineProperty(window,'__VOLNA__',{value:Object.freeze({resource,fileInfo,batch,rememberRpcCover,ready,syncLikesMap:(map,uid,likedValue)=>{localFavorites?.syncMap(uid,map,likedValue);console.info(`[Volna Native] favorites state saved=${localFavorites?.read(uid).length??0} tracks=${map?.size??0}`);}}),writable:false});
 ready.then(c=>console.info(`[Volna Native] ready tracks=${c.urls.size} artists=${c.artists.size} albums=${c.albums.size}`)).catch(()=>console.error('[Volna Native] catalogue failed'));

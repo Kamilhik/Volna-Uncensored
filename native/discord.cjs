@@ -1,12 +1,14 @@
 'use strict';
 const net=require('node:net');
 const crypto=require('node:crypto');
+const {coverUrl}=require('./cover.cjs');
 function frame(op,value){const data=Buffer.isBuffer(value)?value:Buffer.from(JSON.stringify(value));const header=Buffer.alloc(8);header.writeUInt32LE(op);header.writeUInt32LE(data.length,4);return Buffer.concat([header,data]);}
 function activityFor(value,now=Date.now()){
  if(!value||value.playing!==true||typeof value.title!=='string'||!value.title.trim())return null;
  const text=v=>String(v??'').replace(/[\x00-\x1f]/g,' ').slice(0,128);
  const activity={name:'Яндекс Музыку',type:2,details:text(value.title),state:text(value.artist)||'Яндекс Музыка'};
- if(value.cover)try{const url=new URL(value.cover);if(url.protocol==='https:'&&!url.username&&!url.password&&['avatars.yandex.net','avatars.mds.yandex.net','raw.githubusercontent.com'].includes(url.hostname))activity.assets={large_image:url.href,large_text:text(value.album)||text(value.title)};}catch{}
+ const cover=coverUrl(value.cover);
+ if(cover)activity.assets={large_image:cover,large_text:text(value.album)||text(value.title)};
  if(Number.isFinite(value.duration)&&value.duration>0&&Number.isFinite(value.position)&&value.position>=0&&value.position<=value.duration){activity.timestamps={start:Math.round(now-value.position*1000),end:Math.round(now+(value.duration-value.position)*1000)};}
  return activity;
 }
