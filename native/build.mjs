@@ -1,4 +1,4 @@
-import{readFile,writeFile,mkdir,cp,readdir,stat}from'node:fs/promises';
+import{readFile,writeFile,mkdir,cp,readdir,unlink}from'node:fs/promises';
 import{createHash}from'node:crypto';
 import path from'node:path';
 import * as asar from'@electron/asar';
@@ -46,8 +46,10 @@ const json=Buffer.from(JSON.stringify(header)),payload=Math.ceil((json.length+4)
 await mkdir(path.join(destination,'resources'),{recursive:true});
 for(const item of await readdir(source,{withFileTypes:true}))if(!item.name.endsWith('.exe')||!item.name.startsWith('Яндекс'))await cp(path.join(source,item.name),path.join(destination,item.name),{recursive:true,force:false,errorOnExist:false});
 const next=Buffer.concat([nextHeader,stock.subarray(dataStart),...replacements.values()]);await writeFile(path.join(destination,'resources/app.asar'),next);
-const executable=await readFile(path.join(source,'Яндекс Музыка.exe')),oldHash=Buffer.from(sha(headerBytes)),position=executable.indexOf(oldHash);
-if(position<0||executable.indexOf(oldHash,position+1)>=0)throw Error('Unknown official executable integrity resource');Buffer.from(sha(json)).copy(executable,position);await writeFile(path.join(destination,'Volna Uncensored.exe'),executable);
+const executableName='Яндекс Музыка.exe';
+const executable=await readFile(path.join(source,executableName)),oldHash=Buffer.from(sha(headerBytes)),position=executable.indexOf(oldHash);
+if(position<0||executable.indexOf(oldHash,position+1)>=0)throw Error('Unknown official executable integrity resource');Buffer.from(sha(json)).copy(executable,position);await writeFile(path.join(destination,executableName),executable);
+await unlink(path.join(destination,'Volna Uncensored.exe')).catch(error=>{if(error.code!=='ENOENT')throw error;});
 const built=path.join(destination,'resources/app.asar');for(const[name,bytes]of replacements)if(!asar.extractFile(built,name.replaceAll('/',path.sep)).equals(bytes))throw Error('Built asset mismatch: '+name);
 if(asar.listPackage(built).some(name=>/pulsesync|wolfylibrary/i.test(name)))throw Error('Unexpected upstream mod file');
 const report={builtAt:new Date().toISOString(),product:'Volna Uncensored',version,engine:'volna-native',baseVersion:pkg.version,source:'official-yandex-installer',sourceAsarSha256:sha(stock),asarSha256:sha(next),exeSha256:sha(executable),profile:'VolnaUncensored',hooks,pulseSync:false,pulseSyncSdk:false};
